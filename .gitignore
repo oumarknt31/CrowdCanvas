@@ -1,0 +1,35 @@
+# PyCharm / IntelliJ IDEA
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+.env/
+env/
+
+# Mac 系统
+.DS_Store
+
+# Windows 系统
+Thumbs.db
+
+# 日志文件
+*.log
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# build / dist
+build/
+dist/
+*.egg-info/
