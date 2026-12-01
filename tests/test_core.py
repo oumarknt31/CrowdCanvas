@@ -21,6 +21,9 @@ from crowd_art.schemas import MotifInstance, PlacementScene, StylePreset  # noqa
 PRESET = ROOT / "crowd_art/style/presets/people_v1_dev.json"
 ATLAS = ROOT / "assets_runtime/people_atlas_v1"
 LUT = ROOT / "crowd_art/style/calibration/coverage_people_atlas_v1.json"
+# the two private calibration photos are not in the public repository; tests that need them skip there
+needs_pairs = pytest.mark.skipif(not (ROOT / "references/pair_01/input.jpg").exists(),
+                                 reason="private reference photos (references/pair_0*) not present")
 
 
 @pytest.fixture(scope="module")
@@ -212,6 +215,7 @@ def test_gamma_brightens_target(preset):
 
 # ---------------------------------------------------------------- analysis
 
+@needs_pairs
 @pytest.mark.parametrize("pair,expect_accent", [("pair_01", True), ("pair_02", False)])
 def test_accent_isolation(pair, expect_accent, preset):
     from crowd_art.analysis.source import analyze
@@ -224,6 +228,7 @@ def test_accent_isolation(pair, expect_accent, preset):
         assert acc.sum() == 0
 
 
+@needs_pairs
 def test_reference_hashes():
     r = subprocess.run([sys.executable, str(ROOT / "tools/verify_references.py")], capture_output=True, text=True)
     assert r.returncode == 0, r.stdout
@@ -269,6 +274,7 @@ def test_accent_rule_is_opt_in():
     assert palette_groups({"accent_srgb8": [150, 40, 40]}, "people", v4)["accent"] == accent_group([150, 40, 40])
 
 
+@needs_pairs
 def test_segmenter_fallback_and_provenance():
     """Classical masks are always available; the local models are used only when installed and verified."""
     from crowd_art.analysis import segment

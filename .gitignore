@@ -23,13 +23,22 @@ mobile/dist/
 *.ipa
 *.aab
 
-# --- photos of real people and third-party artworks (public repo) ---
-references/
-benchmarks/**/*.jpg
-benchmarks/**/*.png
-benchmarks/**/*.webp
-mobile/crowd_art_mobile/test/fixtures/*/photo.jpg
-mobile/crowd_art_mobile/assets/samples/
+# --- photos of other real people and third-party artworks (public repo) ---
+references/*
+# keep: public-domain official portraits (US Congress), used by the tests
+!references/fresh/
+# keep: the owner's own calibration photos and their crowd-art targets (published with the owner's consent, 2026-12-01)
+!references/pair_01
+!references/pair_02
+!references/People Motif Style/
+references/People Motif Style/*
+!references/People Motif Style/pair_01/
+!references/People Motif Style/pair_02/
+# celebrity press photos used only by the benchmark tool (the owner's photos and public-domain ones are kept)
+mobile/crowd_art_mobile/test/fixtures/mbappe/photo.jpg
+mobile/crowd_art_mobile/test/fixtures/zuckerberg/photo.jpg
+mobile/crowd_art_mobile/test/fixtures/bezos/photo.jpg
+mobile/crowd_art_mobile/test/fixtures/harry_kane/photo.jpg
 Marylin Monroe With Break Away.png
 
 # --- Flutter / Xcode / Gradle build output ---

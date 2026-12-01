@@ -24,8 +24,9 @@ python3.11 -m venv .venv && .venv/bin/pip install -r requirements.lock
 
 ### Not in this repository
 
-- **Photos of real people and third-party artworks** (reference portraits, the artists' works studied, benchmark and test
-  photos). Tests that need them skip or fail without them; put your own photos in `references/` and `benchmarks/`.
+- **Photos of other real people and third-party artworks** (celebrity test photos, the artist's works that were studied).
+  Included: Oumar's own photos (calibration pairs, app samples) and public-domain portraits (`references/fresh/`,
+  `benchmarks/`) used by the tests.
 - **`assets_runtime/models/BiRefNet-portrait-epoch_150.onnx`** (973 MB, over GitHub's file limit). Get it from the
   link in `assets_runtime/models/manifest.json` (the app falls back to classical masks without it).
 - **Blender renders** (`blender_assets/out/`), rebuilt with `blender_assets/run_build.sh`. The atlases the engine reads are in `assets_runtime/`.

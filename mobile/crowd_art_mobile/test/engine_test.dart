@@ -134,7 +134,7 @@ void main() {
     });
 
     test('scene round-trips through its binary form (gallery)', () {
-      setFixturePhoto(engine, 'harry_kane');
+      setFixturePhoto(engine, 'dev_03'); // public-domain portrait (the repository leaves celebrity photos out)
       final s = engine.compose('pin_nails', const UserSettings()).scene;
       final s2 = Scene.fromBytes(s.toBytes());
       expect(s2.n, s.n);
