@@ -1,0 +1,38 @@
+{
+  "preset_id": "people_v0_uncalibrated",
+  "status": "UNCALIBRATED_STARTER_NOT_A_99_PERCENT_CLAIM",
+  "family": "people",
+  "atlas_id": "people_atlas_v1",
+  "canvas": {"aspect": [4, 5], "units": "longest_edge=1, y down"},
+  "background": {
+    "paper_srgb8": [239, 231, 221],
+    "paper_source": "Stage 0 unmarked-paper median of both targets",
+    "texture_seed": 7,
+    "texture_tint": [1.0, 0.98, 0.96],
+    "texture_octaves": [
+      {"cell": 0.03, "blur": 1.2, "std": 4.5},
+      {"cell": 0.008, "blur": 1.0, "std": 3.5},
+      {"cell": 0.0012, "blur": 0.6, "std": 1.2}
+    ]
+  },
+  "framing": {
+    "eye_mid_canvas": [0.3936, 0.389],
+    "interocular_canvas": 0.143,
+    "rotation": "none (source head angle preserved)",
+    "source": "Stage 0 agent-annotated target eye points, mean of both pairs"
+  },
+  "light": {
+    "shadow_strength": 0.35,
+    "screen_shadow_angle_deg": 35.0,
+    "shadow_length_over_height": 0.72,
+    "note": "Angle/length are baked into the atlas by the Blender sun; strength scales ground darkening."
+  },
+  "regions": {},
+  "palettes": {},
+  "placement": {},
+  "optimization": {},
+  "scatter": {},
+  "accent": {},
+  "calibration": {"coverage_lookup": "NOT_YET_MEASURED"},
+  "notes": "Stage 0 starter. Region, palette, placement and optimizer blocks are filled in by later stages and versioned as new preset files."
+}

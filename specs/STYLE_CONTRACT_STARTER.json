@@ -1,0 +1,94 @@
+{
+  "preset_id": "approved_crowd_portrait_candidate_v0",
+  "status": "UNCALIBRATED_STARTER_NOT_A_99_PERCENT_CLAIM",
+  "authority": "references/pair_01/target.png",
+  "adaptation_reference": "references/pair_02/target.png",
+  "interpretation": "Measured corner colors are estimates from the supplied files. All other numeric ranges are initial engineering choices to fit and review, not recovered model settings.",
+  "runtime": {
+    "offline_required": true,
+    "cloud_inference": false,
+    "api_keys": false,
+    "generative_image_inference": false,
+    "runtime_downloads": false,
+    "analysis_only_local_models_optional": true,
+    "non_neural_mask_fallback_required": true
+  },
+  "canvas": {
+    "default_aspect_ratio": [4, 5],
+    "framing": "centered_head_and_upper_torso_with_negative_space",
+    "coordinate_units": "normalized_to_canvas_longest_edge",
+    "image_y_axis": "positive_down"
+  },
+  "background": {
+    "initial_srgb8": [237, 228, 218],
+    "pair_01_corner_median_srgb8_measured_estimate": [237, 228, 217],
+    "pair_02_corner_median_srgb8_measured_estimate": [237, 229, 219],
+    "measurement_method": "Median of four corner patches, each 12 percent of image width and height; sparse people may remain in the patches.",
+    "texture": "subtle_shared_paper_texture",
+    "same_background_inside_face_gaps": true,
+    "source_dependent_face_underpaint": false
+  },
+  "camera": {
+    "projection_candidate": "orthographic",
+    "elevation_angle_definition": "degrees_above_ground_plane",
+    "initial_elevation_candidates_deg": [50, 60, 70],
+    "fitted_elevation_deg": null,
+    "single_camera_per_style": true
+  },
+  "light": {
+    "source_screen_quadrant": "upper_left",
+    "shadow_screen_direction_deg_initial": 45,
+    "angle_definition": "0_right_90_down",
+    "candidate_shadow_length_over_projected_person_height": [0.35, 0.65, 1.0],
+    "fitted_shadow_parameters": null,
+    "softness": "short_soft_reference_matched",
+    "shared_world_light": true,
+    "random_per_person_light": false,
+    "rotate_baked_shadow_with_heading": false
+  },
+  "motif": {
+    "family": "realistic_miniature_standing_and_walking_people",
+    "body_shape": "adult_human_proportions",
+    "initial_asset_grid": {"poses": 8, "world_headings": 8, "wardrobes": 6},
+    "isolated_fringe_height_over_canvas_longest_edge_initial_range": [0.009, 0.018],
+    "central_face_height_over_canvas_longest_edge_initial_range": [0.003, 0.009],
+    "hair_height_over_canvas_longest_edge_initial_range": [0.005, 0.013],
+    "fit_ranges_to_manually_checked_reference_samples": true,
+    "heading": "rotate_model_in_world_or_select_matching_heading_asset",
+    "arbitrary_screen_rotation_of_upright_people": false,
+    "invalid_interpenetration": false,
+    "plausible_projected_occlusion_allowed": true,
+    "required_metadata": ["asset_id", "pose", "wardrobe", "world_heading", "feet_anchor", "alpha_convention", "color_space", "shadow_pass", "ground_footprint", "bbox", "camera_version", "light_version"]
+  },
+  "tone": {
+    "gamma_ui_convention": "value_above_one_brightens",
+    "gamma_formula": "Y_gamma = Y ** (1 / gamma)",
+    "gamma_neutral": 1.0,
+    "palette": "charcoal_muted_neutrals_plus_masked_garment_accents",
+    "face_mode": "neutral_motif_density_on_exposed_ivory_ground",
+    "continuous_skin_fill": false,
+    "preserve_original_garment_content": true,
+    "accent_rule": "explicit_region_and_chroma_mask_not_skin_RGB_heuristic_alone",
+    "regional_tone_curves": "shared_bounded_monotone_curves_to_be_fitted",
+    "coverage_lookup_status": "MUST_BE_RENDER_CALIBRATED"
+  },
+  "placement": {
+    "initialization": "seeded_variable_density_blue_noise_or_weighted_centroid",
+    "relaxation": "feature_and_boundary_constrained",
+    "actual_shape_and_ground_footprint_constraints": true,
+    "coarse_to_fine_render_error_refinement": true,
+    "separate_foreground_and_scatter_seeds": true,
+    "regular_grid": false,
+    "scene_independent_of_export_resolution": true
+  },
+  "validation": {
+    "source_texture_in_renderer": false,
+    "target_face_template_in_runtime": false,
+    "object_id_debug_pass": true,
+    "background_only_ablation": true,
+    "regional_scores_required": true,
+    "held_out_inputs_required": true,
+    "human_visual_review_required_for_style_claim": true,
+    "accuracy_percentage": null
+  }
+}

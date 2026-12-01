@@ -1,0 +1,52 @@
+# --- environment, caches, scratch (rebuilt on each machine) ---
+.venv/
+.tmp/
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+*.iml
+
+# --- secrets (never in git) ---
+.env
+credentials.json
+token.json
+
+# --- too large for GitHub (>100 MB) or regenerated ---
+assets_runtime/models/*.onnx
+evidence/
+mobile/evidence/
+mobile/dist/
+*.apk
+*.ipa
+*.aab
+
+# --- photos of real people and third-party artworks (public repo) ---
+references/
+benchmarks/**/*.jpg
+benchmarks/**/*.png
+benchmarks/**/*.webp
+mobile/crowd_art_mobile/test/fixtures/*/photo.jpg
+mobile/crowd_art_mobile/assets/samples/
+Marylin Monroe With Break Away.png
+
+# --- Flutter / Xcode / Gradle build output ---
+mobile/crowd_art_mobile/build/
+mobile/crowd_art_mobile/.dart_tool/
+mobile/crowd_art_mobile/.flutter-plugins
+mobile/crowd_art_mobile/.flutter-plugins-dependencies
+mobile/crowd_art_mobile/ios/Pods/
+mobile/crowd_art_mobile/ios/.symlinks/
+mobile/crowd_art_mobile/ios/Flutter/ephemeral/
+mobile/crowd_art_mobile/ios/Flutter/Generated.xcconfig
+mobile/crowd_art_mobile/ios/Flutter/flutter_export_environment.sh
+mobile/crowd_art_mobile/android/.gradle/
+mobile/crowd_art_mobile/android/.kotlin/
+mobile/crowd_art_mobile/android/local.properties
+mobile/crowd_art_mobile/android/app/.cxx/
+xcuserdata/
+
+# --- Blender renders (rebuilt by blender_assets/run_build.sh; the atlases in assets_runtime/ are what the engine reads) ---
+blender_assets/out/

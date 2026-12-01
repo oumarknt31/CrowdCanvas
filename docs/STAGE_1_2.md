@@ -1,0 +1,97 @@
+# Stages 1–2: miniature-human assets, atlas, and compositor
+
+Status: **Stage 1 PASSED WITH STATED LIMITS. Stage 2 PASSED.** Stage 1 is a visual judgement made by the agent, not an independent review.
+
+## Reproduce
+
+```bash
+# Build-time only (Blender 5.2.3 LTS, Cycles). The runtime never needs Blender.
+blender_assets/run_build.sh blender_assets/out/people_atlas_v1 --elevations 55 --res 320 \
+    --shadow_angle 38 --shadow_len 0.72                    # full passes, 192 assets (~30 min on M4, 2 procs)
+blender_assets/run_build.sh blender_assets/out/people_atlas_v1 --elevations 55 --res 320 \
+    --shadow_angle 48 --shadow_len 0.82 --passes shadow   # sun v3: shadow pass only
+.venv/bin/python -m crowd_art.cli pack-atlas blender_assets/out/people_atlas_v1 \
+    assets_runtime/people_atlas_v1 --atlas-id people_atlas_v1
+# Camera candidate sheet (stage 1) and atlas/compositor checks (stage 2)
+blender_assets/run_build.sh .tmp/pilot --elevations 50 58 65 --bodies m_avg m_broad f_avg f_skirt \
+    --poses walk_a stand_a --headings 0 135 270
+.venv/bin/python tools/stage1_pilot_sheet.py --renders .tmp/pilot --out evidence/stage1
+.venv/bin/python tools/stage1_pilot_sheet.py --renders blender_assets/out/people_atlas_v1 --out evidence/stage1/chosen_e55 --elevations 55
+.venv/bin/python tools/stage2_atlas_checks.py --atlas assets_runtime/people_atlas_v1 --out evidence/stage2
+```
+
+## Asset provenance
+
+No downloadable human-mesh library with clear rights could be verified unattended, so **every figure is authored procedurally** in `blender_assets/human_model.py` (original code, no third-party meshes).
+
+- Each body is a skeleton made of exact-size primitives: ellipsoid chest, waist and pelvis, tapered limb tubes, and joint spheres. A voxel remesh at 9 mm unions them, and a smooth modifier finishes the surface.
+- The head is an ellipsoid. The hair is a cap (short), a cap plus a back ellipsoid (long), or a cap plus a bun.
+- Variants include a skirt cone and a bag.
+- Parts are assigned to five material slots (top, bottom, skin, hair, shoes/accessory) by nearest skeleton segment.
+- 4 bodies (`m_avg`, `m_broad`, `f_avg`, `f_skirt`) × 6 poses (4 gait phases, 2 standing) × **8 world headings** = **192 assets**.
+- Headings come from rotating the **model in world space** before rendering. The sun never moves, so shadows change shape with heading but keep their direction.
+
+Per asset, Cycles renders four passes at 320² (orthographic, 3.0 m frame, view transform *Standard*):
+
+- **shade**: white albedo, lit by the sun and sky.
+- **id1** and **id2**: emission coverage of the 5 parts.
+- **shadow**: the figure is invisible to the camera and a ground shadow catcher records the shadow.
+
+The packer (`crowd_art/assets/atlas.py`) does the following:
+
+1. Converts sRGB to linear **once**.
+2. Builds premultiplied, shading-weighted part coverage `Q_k`, so a figure's color for palette `C` is `Q @ C`. This is linear in Q, so resampling before tinting is exact.
+3. Removes a faint sky-occlusion veil from the shadow pass (3 % floor, documented below).
+4. Crops each asset to its body plus shadow bounding box.
+5. Records the feet anchor, the alpha-bbox figure height (the same definition used on the target), the footprint, and full metadata.
+
+The atlas is deterministic: re-packing the same renders gives the identical hash.
+
+## Stage 1: camera and pilot findings
+
+Measurements below come from `evidence/stage1/*/pilot_measurements.json`, using the same isolated-figure method as the Stage 0 target measurement.
+
+| Candidate | fig. h/w | shadow angle | shadow len/h | Verdict |
+|---|---|---|---|---|
+| target pair_01 | 2.09 | 34° | 0.74 | reference |
+| 50° (pilot 1) | 2.53 | 32° | 1.13 | figures too tall/thin |
+| 58° (pilot 1) | 2.00 | 30° | 1.23 | closest aspect; stiff poses |
+| 65° (pilot 1) | 1.61 | 35° | 0.99 | too squat/top-down |
+| **55° (chosen, sun v2)** | 2.30 | 24° | 0.69 | adopted, but shadows too flat |
+
+The pilot iterations, all kept as evidence:
+
+1. **Metaball bodies:** the torso and pelvis did not materialize, so the bodies read as sticks. Rejected and replaced by primitives plus remesh.
+2. **Primitive bodies, first poses:** too stiff (legs together, arms glued to the sides).
+3. **Natural gait v1:** strides too long (lunges), one stray outstretched arm, and spiky long hair. Fixed.
+4. **Gait v2** (`iteration2_e55_gait_v2_x4_left.png`): believable walkers at 1×, arms close to the body. Adopted.
+5. **Sun v2 → v3:** at equal pixel scale the target's shadows were steeper and a little longer than ours (24° vs 34° by the same method, which the eye confirms). Only the shadow pass was re-rendered with the screen-angle parameter at 48° and length 0.82 (`--passes shadow`). Re-measured values are reported in `evidence/stage1/chosen_e55_sunv3/`.
+
+**Visible mismatches that remain:**
+
+- At ×4 inspection the figures are clean CG mannequins. They have no faces, cloth folds, or texture, and some heads look helmet-like.
+- The target's figures, generated by an image model, have painterly detail and a light rim halo. We deliberately do not reproduce the halo.
+- At the intended output scale (5–25 px) the figures read as people, and the dark hair blob dominates very small figures. Stage 5 handles this with a warm-hair palette rule for face figures.
+- Poses are limited to 6, and there are no children, sitting people, or groups.
+
+**Asset bottleneck (honest statement):** a richer human library would most improve close-up quality. That means licensed scanned or sculpted people, cloth, and hair variety. The pipeline is ready for it: any Blender model that exposes the 5 part materials can be dropped into `build_atlas.py`.
+
+## Stage 2: compositor and atlas checks (`evidence/stage2/stage2_report.json`)
+
+| Check | Result |
+|---|---|
+| Renderer inputs | `render_scene(scene, preset, atlas, out_long, …)`. There is no source or target parameter, and `tests/test_core.py::test_renderer_cannot_receive_a_source_photo` enforces this. |
+| Motifs off → only paper | max abs difference to the procedural paper **0.0** |
+| Every changed pixel explained by object alpha or shadow | **0 unexplained** of 252,699 changed pixels. The first run found 103 unexplained pixels: cubic resampling left color where alpha was 0. Fixed by re-enforcing premultiplication after resampling. |
+| Halo / premultiplication | 0.18 % of edge pixels (worst asset 1.5 %) outside the interior color range ±0.08; no visible halo over black, white, or paper (`halo_check_black_white_paper_x3.png`) |
+| Shared light | Shadow centroid direction from the feet is about 32–45° across all 8 headings (std ≤4.4° within a heading). It varies with silhouette and never rotates with heading. |
+| Tiled (128 px) vs monolithic | max 3·10⁻⁸ linear, **0** sRGB8 levels |
+| Dense cluster / overlap / shadow-only / ID pass | `dense_cluster_and_overlap.png`, `shadow_only.png`, `dense_cluster_ids.png`. Crowds remain individually legible, and nearer figures occlude farther ones (painter order by projected feet depth). |
+| Memory | decoded atlas 94.7 MB (192 assets); resampled-sprite LRU cache bounded at 512 MB (106 MB used in the check); atlas load 0.29 s |
+
+**Documented approximations:**
+
+- Shadows are composited onto the ground only. They do not fall onto other figures.
+- Overlapping shadows combine by **max**: with one sun, overlapping shadows do not double-darken.
+- The 3 % shadow floor removes a sky-occlusion veil that otherwise greyed the paper by 2–5 sRGB levels in dense scenes. A little contact shadow is lost with it.
+- Sprite positions are rounded to whole output pixels. That jitter is below 0.5 px, and it is identical in tiled and monolithic renders.

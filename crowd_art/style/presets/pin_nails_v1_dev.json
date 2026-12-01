@@ -1,0 +1,163 @@
+{
+  "preset_id": "pin_nails_v1_dev",
+  "status": "DEVELOPMENT_UNCALIBRATED",
+  "family": "pin_nails",
+  "atlas_id": "pin_nails_atlas_v1",
+  "canvas": {
+    "aspect": [
+      4,
+      5
+    ],
+    "units": "longest_edge=1, y down"
+  },
+  "background": {
+    "paper_srgb8": [
+      239,
+      231,
+      221
+    ],
+    "paper_source": "Stage 0 unmarked-paper median of both targets",
+    "texture_seed": 7,
+    "texture_tint": [
+      1.0,
+      0.98,
+      0.96
+    ],
+    "texture_octaves": [
+      {
+        "cell": 0.03,
+        "blur": 1.2,
+        "std": 1.0
+      },
+      {
+        "cell": 0.008,
+        "blur": 1.0,
+        "std": 2.1
+      },
+      {
+        "cell": 0.0012,
+        "blur": 0.6,
+        "std": 2.6
+      }
+    ]
+  },
+  "framing": {
+    "eye_mid_canvas": [
+      0.3936,
+      0.389
+    ],
+    "interocular_canvas": 0.143,
+    "rotation": "none (source head angle preserved)",
+    "source": "Stage 0 agent-annotated target eye points, mean of both pairs",
+    "dispersal": {
+      "y0": 0.8,
+      "y1": 0.97,
+      "x0": 0.27,
+      "x1": 0.4
+    }
+  },
+  "light": {
+    "shadow_strength": 0.35,
+    "screen_shadow_angle_deg": 35.0,
+    "shadow_length_over_height": 0.72,
+    "note": "Angle/length are baked into the atlas by the Blender sun; strength scales ground darkening.",
+    "foreground_shadow_scale": 0.55
+  },
+  "regions": {
+    "face": {
+      "heights": [
+        0.004,
+        0.0065
+      ],
+      "curve": {
+        "f0": 0.78,
+        "k": 1.6,
+        "fmin": 0.2,
+        "power": 1.0,
+        "alpha_local": 0.9
+      },
+      "dark_feature_below": 0.5,
+      "illum_sigma_iod": 0.2
+    },
+    "feature": {
+      "heights": [
+        0.0034,
+        0.0052
+      ]
+    },
+    "hair": {
+      "heights": [
+        0.0055,
+        0.0085
+      ],
+      "curve": {
+        "f0": 0.22,
+        "k": 0.15,
+        "fmin": 0.2,
+        "power": 1.0
+      }
+    },
+    "clothing": {
+      "heights": [
+        0.0065,
+        0.0095
+      ],
+      "curve": {
+        "fmin": 0.26,
+        "power": 0.7
+      },
+      "light_above": 0.62
+    },
+    "accent": {
+      "f_rel": 0.45,
+      "fmin": 0.3
+    }
+  },
+  "palettes": {
+    "source": "crowd_art.style.palettes.DEFAULT_GROUPS",
+    "accent_rule": "accent_group(source garment median color)"
+  },
+  "placement": {
+    "relax_iters": 3,
+    "relax_step": 0.6,
+    "min_sep": 0.38,
+    "note": "min_sep in units of motif height (ground footprint), not a full-height disk"
+  },
+  "optimization": {
+    "scales": [
+      0.003,
+      0.007,
+      0.015
+    ],
+    "scale_weights": [
+      0.3,
+      0.45,
+      0.25
+    ],
+    "b_edge": 0.5,
+    "edge_scale": 0.0035,
+    "tile": 0.03,
+    "residual_threshold": 0.015,
+    "iterations": 10,
+    "seconds": 600,
+    "min_rel_improvement": 0.002,
+    "note": "scales are Gaussian sigmas in canvas units (~0.5x, 1x, 2x face-motif height)"
+  },
+  "scatter": {
+    "heights": [
+      0.01,
+      0.014
+    ],
+    "near_density": 4200,
+    "far_density": 650,
+    "decay": 0.05,
+    "note": "filled in Stage 5",
+    "min_sep": 1.2,
+    "inside_fraction": 0.0
+  },
+  "accent": {},
+  "calibration": {
+    "coverage_lookup": "NOT_YET_MEASURED"
+  },
+  "notes": "pin_nails family preset derived from people_v1_dev: own atlas, palettes (crowd_art.style.palettes.FAMILY_GROUPS), sizes, spacing and coverage lookup. Not separately fitted to any reference (none exists for this family)."
+}

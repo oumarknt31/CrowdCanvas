@@ -1,0 +1,45 @@
+name: crowd_art_mobile
+description: "Crowd Art: offline portraits drawn from thousands of tiny motifs."
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  tflite_flutter: 0.12.1
+  image_picker: 1.2.4
+  share_plus: 13.3.1
+  path_provider: 2.1.6
+  image: 4.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/motifs/people/
+    - assets/motifs/butterflies/
+    - assets/motifs/pin_nails/
+    - assets/motifs/aerial/
+    - assets/styles/
+    - assets/paper/
+    - assets/models/
+    - assets/samples/
+    - assets/onboarding/
+  fonts:
+    - family: Cormorant
+      fonts:
+        - asset: assets/fonts/CormorantGaramond.ttf
+        - asset: assets/fonts/CormorantGaramond-Italic.ttf
+          style: italic
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf

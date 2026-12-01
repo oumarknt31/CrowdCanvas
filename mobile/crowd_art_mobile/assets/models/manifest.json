@@ -1,0 +1,14 @@
+{
+ "blaze_face_short_range.tflite": {
+  "bytes": 229746,
+  "sha256": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f"
+ },
+ "face_landmarks_detector.tflite": {
+  "bytes": 2553590,
+  "sha256": "c7d54204ce0448474c7f3fa9af494787c0965cbdd6f20fc72867e43046bd43d5"
+ },
+ "selfie_multiclass_256x256.tflite": {
+  "bytes": 16371837,
+  "sha256": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0"
+ }
+}

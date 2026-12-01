@@ -1,0 +1,10 @@
+# Runtime dependencies (offline after installation). Exact versions: requirements.lock
+numpy>=2.0
+scipy>=1.13
+opencv-python-headless>=4.9,<5   # 5.x removed the Haar CascadeClassifier used for face detection
+pillow>=10
+PySide6>=6.6                      # desktop UI only
+onnxruntime>=1.18                 # optional: local person-outline model (falls back to GrabCut without it)
+ai-edge-litert>=1.0               # optional: local part-label model (hair/face/clothes)
+numba>=0.60                       # optional: real-time animation frames (numpy fallback: same frames, ~30x slower)
+pytest                            # tests only

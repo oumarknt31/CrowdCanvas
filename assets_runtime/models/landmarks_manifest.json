@@ -1,0 +1,14 @@
+{
+ "note": "Optional face-landmark model for the aerial style (Stage 25). Runtime verifies sha256; the aerial engine falls back to the zone method if absent.",
+ "face_landmarks": {
+  "file": "mediapipe_face_landmarks_detector.tflite",
+  "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task (face_landmarks_detector.tflite inside the .task zip)",
+  "task_sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+  "sha256": "c7d54204ce0448474c7f3fa9af494787c0965cbdd6f20fc72867e43046bd43d5",
+  "bytes": 2553590,
+  "model": "MediaPipe Face Landmarker v1 (Google): Face Mesh with attention, 478 landmarks incl. irises",
+  "license": "Apache-2.0 (MediaPipe model card: Face Landmarker / Face Mesh V2)",
+  "input": "1x256x256x3 RGB float in [0,1], upright face crop",
+  "output": "1x1x1x1434 = 478 x (x, y, z) in crop pixels; 1x1x1x1 face presence logit"
+ }
+}

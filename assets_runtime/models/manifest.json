@@ -1,0 +1,27 @@
+{
+  "note": "Optional analysis helpers; runtime verifies sha256 and falls back to classical masks if absent.",
+  "models": {
+    "person_matte": {
+      "file": "BiRefNet-portrait-epoch_150.onnx",
+      "url": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/BiRefNet-portrait-epoch_150.onnx",
+      "sha256": "1ba1c8ff5a7bbfadc8d8d13fb11d7be793f91f23d9d466549e37a854f6668f99",
+      "bytes": 972666916,
+      "model": "BiRefNet (Zheng et al., 2024), portrait-matting weights, epoch 150; ONNX export distributed by rembg",
+      "license": "MIT (BiRefNet code and weights: github.com/ZhengPeng7/BiRefNet; ONNX export: github.com/danielgatis/rembg, MIT)",
+      "input": "1x3x1024x1024 RGB, ImageNet mean/std",
+      "output": "1x1x1024x1024 logits -> sigmoid alpha",
+      "role": "person/background boundary (subject outline)"
+    },
+    "parts": {
+      "file": "selfie_multiclass_256x256.tflite",
+      "url": "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite",
+      "sha256": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+      "bytes": 16371837,
+      "model": "MediaPipe Selfie Multiclass Segmentation 256x256 (Google)",
+      "license": "Apache-2.0 (MediaPipe model card: Selfie Multiclass Segmentation)",
+      "input": "1x256x256x3 RGB float in [0,1]",
+      "output": "1x256x256x6 class scores: background, hair, body-skin, face-skin, clothes, others",
+      "role": "part labels inside the subject (hair, face, clothing)"
+    }
+  }
+}

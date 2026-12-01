@@ -1,0 +1,94 @@
+{
+ "split": "development",
+ "purpose": "development: may influence general fixes (then it is no longer unbiased)",
+ "items": [
+  {
+   "file": "dev_00.jpg",
+   "title": "File:Mae Jemison - Official portrait of 1987 astronaut candidate.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mae_Jemison_-_Official_portrait_of_1987_astronaut_candidate.jpg/1920px-Mae_Jemison_-_Official_portrait_of_1987_astronaut_candidate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mae_Jemison_-_Official_portrait_of_1987_astronaut_candidate.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-s87-45893\">NASA Image and Video Library</a>",
+   "artist": "NASA",
+   "sha256": "c0f08ab8720da4700872a83af2fff1e1ff6580c575bf1409e5f00b3ec61819bf",
+   "bytes": 806599
+  },
+  {
+   "file": "dev_01.jpg",
+   "title": "File:Jonny Kim official portrait.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Jonny_Kim_official_portrait.jpg/1920px-Jonny_Kim_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jonny_Kim_official_portrait.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/nasa2explore/44764444431/\">https://www.flickr.com/photos/nasa2explore/44764444431/</a>",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q117493256\" class=\"extiw\" title=\"d:Q117493256\"><span title=\"American photographer\">Bill Stafford</span></a></bdi>",
+   "sha256": "b421ddd00728ba9a76cb14d59bb8f86bc5428cc51450302e65f9aa3fae0c322d",
+   "bytes": 759332
+  },
+  {
+   "file": "dev_02.jpg",
+   "title": "File:Jasmin Moghbeli official portrait.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Jasmin_Moghbeli_official_portrait.jpg/1920px-Jasmin_Moghbeli_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jasmin_Moghbeli_official_portrait.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/nasa2explore/42953213510/\">https://www.flickr.com/photos/nasa2explore/42953213510/</a>",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q117493256\" class=\"extiw\" title=\"d:Q117493256\"><span title=\"American photographer\">Bill Stafford</span></a></bdi>",
+   "sha256": "4936131381ad179588796cc0d447763a85753a7ba36735767e61f844137c2329",
+   "bytes": 800713
+  },
+  {
+   "file": "dev_03.jpg",
+   "title": "File:Frank Rubio official portrait.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Frank_Rubio_official_portrait.jpg/1920px-Frank_Rubio_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Frank_Rubio_official_portrait.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/nasa2explore/44763354501/\">https://www.flickr.com/photos/nasa2explore/44763354501/</a>",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q117493256\" class=\"extiw\" title=\"d:Q117493256\"><span title=\"American photographer\">Bill Stafford</span></a></bdi>",
+   "sha256": "7033a936abb7f3a5f2adfedb3c2dc92c40915673a471c094ed38d245f9eff39e",
+   "bytes": 904815
+  },
+  {
+   "file": "dev_04.jpg",
+   "title": "File:Kalpana Chawla, NASA photo portrait in orange suit.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg/1920px-Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kalpana_Chawla,_NASA_photo_portrait_in_orange_suit.jpg",
+   "license": "Public domain",
+   "credit": "<p><a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://science.ksc.nasa.gov/shuttle/missions/sts-107/images/high/KSC-02PD-1127.jpg\" href=\"https://science.ksc.nasa.gov/shuttle/mission",
+   "artist": "NASA",
+   "sha256": "3959915f0e49f39fcb7a9764f98d41c21dcbdd71bdfbca572ee9d9341da694db",
+   "bytes": 1061993
+  },
+  {
+   "file": "dev_05.jpg",
+   "title": "File:Official portrait of astronaut Linda M. Godwin.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Official_portrait_of_astronaut_Linda_M._Godwin.jpg/1920px-Official_portrait_of_astronaut_Linda_M._Godwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_astronaut_Linda_M._Godwin.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-S90-26968\">NASA Image and Video Library</a>",
+   "artist": "NASA",
+   "sha256": "05bc133e5b4ee5da4ef4bc4dbf89f92caa7dffaa860aca1b5eb3ac475625c7c3",
+   "bytes": 810279
+  },
+  {
+   "file": "dev_06.jpg",
+   "title": "File:Official Portrait - Astronaut Michael A. Baker.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Official_Portrait_-_Astronaut_Michael_A._Baker.jpg/1920px-Official_Portrait_-_Astronaut_Michael_A._Baker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Official_Portrait_-_Astronaut_Michael_A._Baker.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-s85-41895\">NASA Image and Video Library</a>",
+   "artist": "NASA",
+   "sha256": "92c89f7884295dedf8cb4464dbab323ea4c753dcae13f7afcc51b553cc79cd17",
+   "bytes": 1018680
+  },
+  {
+   "file": "dev_07.jpg",
+   "title": "File:NASA astronaut Leland D. Melvin with his dogs Jake and Scout.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg/1920px-NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://x.com/NASA/status/1638959012824879111/photo/1\">NASA on Twitter</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/2024",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q117456812\" class=\"extiw\" title=\"d:Q117456812\"><span title=\"American photographer\">Robert Markowitz</span></a></bdi>",
+   "sha256": "5b39b230d5d80c8256c235d1e5a77430cd0e170bcbb1013797f65fbd8b8fd84b",
+   "bytes": 574409
+  }
+ ]
+}

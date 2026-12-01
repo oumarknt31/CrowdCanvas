@@ -1,0 +1,4192 @@
+{
+ "atlas_id": "pin_nails_atlas_v2",
+ "atlas_hash": "0313ea90d89e7b3df5e5809feffd579b068d7526cee4cf5291858694a46a72b8",
+ "parts": [
+  "top",
+  "bottom",
+  "skin",
+  "hair",
+  "shoes"
+ ],
+ "albedo": 0.8,
+ "n_assets": 72,
+ "convention": "Q,alpha premultiplied linear; shadow = ground opacity",
+ "assets": [
+  {
+   "asset_id": "dome_mid_h000",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    145,
+    107
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    76.62063598632812
+   ],
+   "figure_height_px": 83.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    86
+   ],
+   "footprint_radius_px": 33.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_mid_h045",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    145,
+    106
+   ],
+   "anchor_px": [
+    36.20000457763672,
+    77.62063598632812
+   ],
+   "figure_height_px": 84.0,
+   "bbox_px": [
+    3,
+    3,
+    78,
+    87
+   ],
+   "footprint_radius_px": 32.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_mid_h090",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    145,
+    106
+   ],
+   "anchor_px": [
+    34.20000457763672,
+    80.62063598632812
+   ],
+   "figure_height_px": 87.0,
+   "bbox_px": [
+    3,
+    3,
+    78,
+    90
+   ],
+   "footprint_radius_px": 32.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_mid_h135",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    144,
+    107
+   ],
+   "anchor_px": [
+    36.20000457763672,
+    83.62063598632812
+   ],
+   "figure_height_px": 90.0,
+   "bbox_px": [
+    3,
+    3,
+    78,
+    93
+   ],
+   "footprint_radius_px": 33.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_mid_h180",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    144,
+    107
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    84.62063598632812
+   ],
+   "figure_height_px": 91.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    94
+   ],
+   "footprint_radius_px": 33.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_mid_h225",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    144,
+    107
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    83.62063598632812
+   ],
+   "figure_height_px": 90.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    93
+   ],
+   "footprint_radius_px": 32.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_mid_h270",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    145,
+    108
+   ],
+   "anchor_px": [
+    47.20000457763672,
+    80.62063598632812
+   ],
+   "figure_height_px": 87.0,
+   "bbox_px": [
+    3,
+    3,
+    78,
+    90
+   ],
+   "footprint_radius_px": 32.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_mid_h315",
+   "family": "pin_nails",
+   "model_id": "dome_mid",
+   "pose": "mid",
+   "body": "dome",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    145,
+    107
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    77.62063598632812
+   ],
+   "figure_height_px": 84.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    87
+   ],
+   "footprint_radius_px": 33.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h000",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    123,
+    99
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    61.620635986328125
+   ],
+   "figure_height_px": 71.0,
+   "bbox_px": [
+    3,
+    3,
+    78,
+    74
+   ],
+   "footprint_radius_px": 39.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h045",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    123,
+    98
+   ],
+   "anchor_px": [
+    34.20000457763672,
+    63.620635986328125
+   ],
+   "figure_height_px": 70.0,
+   "bbox_px": [
+    3,
+    3,
+    78,
+    73
+   ],
+   "footprint_radius_px": 39.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h090",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    123,
+    97
+   ],
+   "anchor_px": [
+    31.20000457763672,
+    67.62063598632812
+   ],
+   "figure_height_px": 74.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    77
+   ],
+   "footprint_radius_px": 38.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h135",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    122,
+    98
+   ],
+   "anchor_px": [
+    34.20000457763672,
+    70.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    80
+   ],
+   "footprint_radius_px": 36.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h180",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    121,
+    99
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    71.62063598632812
+   ],
+   "figure_height_px": 79.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    82
+   ],
+   "footprint_radius_px": 37.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h225",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    121,
+    99
+   ],
+   "anchor_px": [
+    46.20000457763672,
+    70.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    80
+   ],
+   "footprint_radius_px": 38.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h270",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    122,
+    100
+   ],
+   "anchor_px": [
+    49.20000457763672,
+    66.62063598632812
+   ],
+   "figure_height_px": 73.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    76
+   ],
+   "footprint_radius_px": 40.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_short_h315",
+   "family": "pin_nails",
+   "model_id": "dome_short",
+   "pose": "short",
+   "body": "dome",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    123,
+    99
+   ],
+   "anchor_px": [
+    46.20000457763672,
+    63.620635986328125
+   ],
+   "figure_height_px": 70.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    73
+   ],
+   "footprint_radius_px": 39.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h000",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h045",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h090",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h135",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h180",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h225",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h270",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "dome_tall_h315",
+   "family": "pin_nails",
+   "model_id": "dome_tall",
+   "pose": "tall",
+   "body": "dome",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    171,
+    116
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    96.62063598632812
+   ],
+   "figure_height_px": 103.0,
+   "bbox_px": [
+    3,
+    3,
+    77,
+    106
+   ],
+   "footprint_radius_px": 25.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h000",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    152,
+    115
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    79.62063598632812
+   ],
+   "figure_height_px": 86.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    89
+   ],
+   "footprint_radius_px": 40.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h045",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    152,
+    115
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    80.62063598632812
+   ],
+   "figure_height_px": 87.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    90
+   ],
+   "footprint_radius_px": 39.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h090",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    151,
+    114
+   ],
+   "anchor_px": [
+    38.20000457763672,
+    83.62063598632812
+   ],
+   "figure_height_px": 90.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    93
+   ],
+   "footprint_radius_px": 38.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h135",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    151,
+    114
+   ],
+   "anchor_px": [
+    40.20000457763672,
+    86.62063598632812
+   ],
+   "figure_height_px": 93.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    96
+   ],
+   "footprint_radius_px": 36.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h180",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    151,
+    115
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    87.62063598632812
+   ],
+   "figure_height_px": 94.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    97
+   ],
+   "footprint_radius_px": 37.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h225",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    151,
+    116
+   ],
+   "anchor_px": [
+    49.20000457763672,
+    86.62063598632812
+   ],
+   "figure_height_px": 93.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    96
+   ],
+   "footprint_radius_px": 37.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h270",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    152,
+    116
+   ],
+   "anchor_px": [
+    51.20000457763672,
+    84.62063598632812
+   ],
+   "figure_height_px": 91.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    94
+   ],
+   "footprint_radius_px": 40.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_mid_h315",
+   "family": "pin_nails",
+   "model_id": "flat_mid",
+   "pose": "mid",
+   "body": "flat",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    152,
+    116
+   ],
+   "anchor_px": [
+    49.20000457763672,
+    80.62063598632812
+   ],
+   "figure_height_px": 87.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    90
+   ],
+   "footprint_radius_px": 40.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h000",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    130,
+    107
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    65.62063598632812
+   ],
+   "figure_height_px": 79.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    82
+   ],
+   "footprint_radius_px": 44.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h045",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    130,
+    106
+   ],
+   "anchor_px": [
+    38.20000457763672,
+    66.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    80
+   ],
+   "footprint_radius_px": 44.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h090",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    130,
+    106
+   ],
+   "anchor_px": [
+    36.20000457763672,
+    70.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    80
+   ],
+   "footprint_radius_px": 43.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h135",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    128,
+    106
+   ],
+   "anchor_px": [
+    38.20000457763672,
+    73.62063598632812
+   ],
+   "figure_height_px": 80.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    83
+   ],
+   "footprint_radius_px": 42.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h180",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    127,
+    107
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    74.62063598632812
+   ],
+   "figure_height_px": 82.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    85
+   ],
+   "footprint_radius_px": 42.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h225",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    128,
+    107
+   ],
+   "anchor_px": [
+    50.20000457763672,
+    73.62063598632812
+   ],
+   "figure_height_px": 80.0,
+   "bbox_px": [
+    3,
+    3,
+    85,
+    83
+   ],
+   "footprint_radius_px": 44.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h270",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    130,
+    108
+   ],
+   "anchor_px": [
+    53.20000457763672,
+    70.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    80
+   ],
+   "footprint_radius_px": 45.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_short_h315",
+   "family": "pin_nails",
+   "model_id": "flat_short",
+   "pose": "short",
+   "body": "flat",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    130,
+    109
+   ],
+   "anchor_px": [
+    51.20000457763672,
+    66.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    87,
+    80
+   ],
+   "footprint_radius_px": 44.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h000",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h045",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h090",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h135",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h180",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h225",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h270",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "flat_tall_h315",
+   "family": "pin_nails",
+   "model_id": "flat_tall",
+   "pose": "tall",
+   "body": "flat",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    178,
+    124
+   ],
+   "anchor_px": [
+    44.20000457763672,
+    99.62063598632812
+   ],
+   "figure_height_px": 106.0,
+   "bbox_px": [
+    3,
+    3,
+    86,
+    109
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h000",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    132,
+    92
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    69.62063598632812
+   ],
+   "figure_height_px": 76.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    79
+   ],
+   "footprint_radius_px": 9.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h045",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    132,
+    91
+   ],
+   "anchor_px": [
+    28.20000457763672,
+    70.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    80
+   ],
+   "footprint_radius_px": 20.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h090",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    131,
+    91
+   ],
+   "anchor_px": [
+    26.20000457763672,
+    73.62063598632812
+   ],
+   "figure_height_px": 80.0,
+   "bbox_px": [
+    3,
+    3,
+    62,
+    83
+   ],
+   "footprint_radius_px": 26.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h135",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    132,
+    91
+   ],
+   "anchor_px": [
+    28.20000457763672,
+    77.62063598632812
+   ],
+   "figure_height_px": 84.0,
+   "bbox_px": [
+    3,
+    3,
+    62,
+    87
+   ],
+   "footprint_radius_px": 28.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h180",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    131,
+    92
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    78.62063598632812
+   ],
+   "figure_height_px": 85.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    88
+   ],
+   "footprint_radius_px": 27.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h225",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    132,
+    92
+   ],
+   "anchor_px": [
+    37.20000457763672,
+    77.62063598632812
+   ],
+   "figure_height_px": 84.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    87
+   ],
+   "footprint_radius_px": 24.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h270",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    131,
+    92
+   ],
+   "anchor_px": [
+    39.20000457763672,
+    73.62063598632812
+   ],
+   "figure_height_px": 80.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    83
+   ],
+   "footprint_radius_px": 20.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_mid_h315",
+   "family": "pin_nails",
+   "model_id": "small_mid",
+   "pose": "mid",
+   "body": "small",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    132,
+    92
+   ],
+   "anchor_px": [
+    37.20000457763672,
+    70.62063598632812
+   ],
+   "figure_height_px": 77.0,
+   "bbox_px": [
+    3,
+    3,
+    62,
+    80
+   ],
+   "footprint_radius_px": 16.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h000",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    110,
+    84
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    54.620635986328125
+   ],
+   "figure_height_px": 60.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    63
+   ],
+   "footprint_radius_px": 29.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h045",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    110,
+    82
+   ],
+   "anchor_px": [
+    26.20000457763672,
+    56.620635986328125
+   ],
+   "figure_height_px": 63.0,
+   "bbox_px": [
+    3,
+    3,
+    62,
+    66
+   ],
+   "footprint_radius_px": 29.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h090",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    110,
+    82
+   ],
+   "anchor_px": [
+    24.20000457763672,
+    60.620635986328125
+   ],
+   "figure_height_px": 67.0,
+   "bbox_px": [
+    3,
+    3,
+    62,
+    70
+   ],
+   "footprint_radius_px": 29.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h135",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    109,
+    83
+   ],
+   "anchor_px": [
+    26.20000457763672,
+    64.62063598632812
+   ],
+   "figure_height_px": 71.0,
+   "bbox_px": [
+    3,
+    3,
+    62,
+    74
+   ],
+   "footprint_radius_px": 28.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h180",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    108,
+    84
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    65.62063598632812
+   ],
+   "figure_height_px": 73.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    76
+   ],
+   "footprint_radius_px": 29.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h225",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    109,
+    85
+   ],
+   "anchor_px": [
+    39.20000457763672,
+    64.62063598632812
+   ],
+   "figure_height_px": 71.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    74
+   ],
+   "footprint_radius_px": 29.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h270",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    110,
+    84
+   ],
+   "anchor_px": [
+    41.20000457763672,
+    60.620635986328125
+   ],
+   "figure_height_px": 67.0,
+   "bbox_px": [
+    3,
+    3,
+    62,
+    70
+   ],
+   "footprint_radius_px": 30.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_short_h315",
+   "family": "pin_nails",
+   "model_id": "small_short",
+   "pose": "short",
+   "body": "small",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    110,
+    84
+   ],
+   "anchor_px": [
+    39.20000457763672,
+    56.620635986328125
+   ],
+   "figure_height_px": 63.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    66
+   ],
+   "footprint_radius_px": 30.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h000",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h045",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 45.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h090",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h135",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 135.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h180",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h225",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 225.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h270",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "small_tall_h315",
+   "family": "pin_nails",
+   "model_id": "small_tall",
+   "pose": "tall",
+   "body": "small",
+   "heading_deg": 315.0,
+   "sprite_size": [
+    159,
+    102
+   ],
+   "anchor_px": [
+    33.20000457763672,
+    90.62063598632812
+   ],
+   "figure_height_px": 97.0,
+   "bbox_px": [
+    3,
+    3,
+    63,
+    100
+   ],
+   "footprint_radius_px": 9.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev60",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "pin_nails_atlas_v2",
+   "elevation_deg": 60.0,
+   "sun": {
+    "sun_elevation_deg": 65.95620775207901,
+    "ground_dir": [
+     0.6149203859609872,
+     -0.7885891952909262
+    ],
+    "light_dir": [
+     0.2505399286746979,
+     -0.32129865884780884,
+     -0.913234293460846
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  }
+ ]
+}

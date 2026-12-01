@@ -1,0 +1,988 @@
+{
+  "preset_id": "pin_nails_v2_frozen",
+  "status": "FROZEN_CANDIDATE 2026-11-17: fitted on 2 related calibration pairs; not validated; no accuracy claim",
+  "family": "pin_nails",
+  "atlas_id": "pin_nails_atlas_v2",
+  "canvas": {
+    "aspect": [
+      4,
+      5
+    ],
+    "units": "longest_edge=1, y down"
+  },
+  "background": {
+    "paper_srgb8": [
+      239,
+      231,
+      221
+    ],
+    "paper_source": "Stage 0 unmarked-paper median of both targets",
+    "texture_seed": 7,
+    "texture_tint": [
+      1.0,
+      0.98,
+      0.96
+    ],
+    "texture_octaves": [
+      {
+        "cell": 0.03,
+        "blur": 1.2,
+        "std": 1.0
+      },
+      {
+        "cell": 0.008,
+        "blur": 1.0,
+        "std": 2.1
+      },
+      {
+        "cell": 0.0012,
+        "blur": 0.6,
+        "std": 2.6
+      }
+    ]
+  },
+  "framing": {
+    "eye_mid_canvas": [
+      0.3936,
+      0.389
+    ],
+    "interocular_canvas": 0.143,
+    "rotation": "none (source head angle preserved)",
+    "source": "Stage 0 agent-annotated target eye points, mean of both pairs",
+    "dispersal": {
+      "y0": 0.8,
+      "y1": 0.97,
+      "x0": 0.27,
+      "x1": 0.4
+    },
+    "photo_edge_fade": 0.15
+  },
+  "light": {
+    "shadow_strength": 0.35,
+    "screen_shadow_angle_deg": 35.0,
+    "shadow_length_over_height": 0.72,
+    "note": "Angle/length are baked into the atlas by the Blender sun; strength scales ground darkening.",
+    "foreground_shadow_scale": 0.55,
+    "group_shadow_scale": {
+      "skin_light": 0.08,
+      "warm_face": 0.6,
+      "light_garment": 0.15
+    }
+  },
+  "regions": {
+    "face": {
+      "heights": [
+        0.00546,
+        0.00748
+      ],
+      "curve": {
+        "type": "logistic",
+        "x_mid": 0.928590981835817,
+        "slope": 5.025266981002918,
+        "fmin": 0.15796772965506453,
+        "alpha_local": 0.6630963356165038,
+        "power": 1.0
+      },
+      "dark_feature_below": 0.6,
+      "illum_sigma_iod": 0.2,
+      "local_contrast": {
+        "sigma_iod": 0.25,
+        "beta": 0.357692210783167,
+        "detail_sigma_iod": 0.04
+      },
+      "tone_bands": {
+        "light_above": 0.8,
+        "highlight_level": 0.92
+      },
+      "ink": {
+        "sigma_iod": 0.012,
+        "threshold": 0.1,
+        "level": 0.1,
+        "importance": 4.0,
+        "edge_margin_sigma": 3.0
+      },
+      "mixture": {
+        "groups": [
+          "skin_light",
+          "warm_face",
+          "dark_warm",
+          "ink"
+        ],
+        "T": [
+          0.15,
+          0.3,
+          0.42,
+          0.57,
+          0.72,
+          0.85,
+          0.95
+        ],
+        "nu": [
+          16.8,
+          15.4,
+          11.2,
+          10.0,
+          8.0,
+          4.0,
+          0.5
+        ],
+        "p": {
+          "skin_light": [
+            0.007,
+            0.0,
+            0.041,
+            0.279,
+            0.594,
+            0.737,
+            0.901
+          ],
+          "warm_face": [
+            0.149,
+            0.575,
+            0.741,
+            0.572,
+            0.223,
+            0.223,
+            0.0
+          ],
+          "dark_warm": [
+            0.407,
+            0.031,
+            0.0,
+            0.037,
+            0.144,
+            0.0,
+            0.078
+          ],
+          "ink": [
+            0.436,
+            0.394,
+            0.218,
+            0.112,
+            0.04,
+            0.04,
+            0.021
+          ]
+        },
+        "ink_nu": 11.0,
+        "seed": 7
+      },
+      "eye_lift": {
+        "rx": 0.6,
+        "ry": 0.36,
+        "inner_rx": 0.2,
+        "inner_ry": 0.075,
+        "strength": 0.3
+      }
+    },
+    "feature": {
+      "heights": [
+        0.00458,
+        0.00634
+      ]
+    },
+    "hair": {
+      "heights": [
+        0.0065,
+        0.0095
+      ],
+      "curve": {
+        "f0": 0.16791117224922336,
+        "k": 0.10553295135962891,
+        "fmin": 0.2,
+        "power": 1.0
+      },
+      "lightness": {
+        "L_black": 24.0,
+        "L_span": 20.0,
+        "gain": 0.45,
+        "light_above": 0.3
+      },
+      "nu": {
+        "nu": 8.0,
+        "below": 0.35
+      },
+      "volume": {
+        "grow": 0.02
+      }
+    },
+    "clothing": {
+      "heights": [
+        0.0075,
+        0.011
+      ],
+      "curve": {
+        "fmin": 0.1,
+        "power": 0.9
+      },
+      "light_above": 0.3,
+      "palette_sigma": 0.03,
+      "light_nu": 3.2
+    },
+    "accent": {
+      "f_rel": 0.36197826349583245,
+      "fmin": 0.3,
+      "nu": 9.0,
+      "heights": [
+        0.007,
+        0.0095
+      ]
+    },
+    "skin_light": {
+      "heights": [
+        0.00572,
+        0.00792
+      ]
+    },
+    "ink": {
+      "heights": [
+        0.00396,
+        0.00528
+      ]
+    }
+  },
+  "palettes": {
+    "groups": {
+      "dark": {
+        "top": [
+          [
+            27,
+            20,
+            17,
+            5
+          ],
+          [
+            46,
+            34,
+            28,
+            4
+          ],
+          [
+            74,
+            55,
+            46,
+            3
+          ],
+          [
+            130,
+            112,
+            97,
+            1.0
+          ],
+          [
+            167,
+            69,
+            27,
+            0.5
+          ],
+          [
+            216,
+            204,
+            189,
+            0.6
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ]
+      },
+      "hair": {
+        "top": [
+          [
+            17,
+            12,
+            10,
+            4
+          ],
+          [
+            51,
+            39,
+            35,
+            3
+          ],
+          [
+            86,
+            78,
+            74,
+            1.5
+          ],
+          [
+            145,
+            134,
+            125,
+            0.9
+          ],
+          [
+            164,
+            88,
+            33,
+            0.5
+          ],
+          [
+            209,
+            197,
+            182,
+            0.6
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ]
+      },
+      "hair_light": {
+        "top": [
+          [
+            150,
+            108,
+            70,
+            4
+          ],
+          [
+            178,
+            140,
+            96,
+            3
+          ],
+          [
+            206,
+            176,
+            128,
+            2
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ]
+      },
+      "dark_warm": {
+        "top": [
+          [
+            92,
+            60,
+            44,
+            3
+          ],
+          [
+            80,
+            45,
+            29,
+            3
+          ],
+          [
+            120,
+            76,
+            50,
+            2
+          ],
+          [
+            60,
+            40,
+            30,
+            2
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "tone_match": {
+          "sigma_L": 16.0,
+          "cov": 0.85,
+          "shade": 0.8,
+          "parts": [
+            "top"
+          ]
+        }
+      },
+      "warm_face": {
+        "top": [
+          [
+            205,
+            170,
+            138,
+            3
+          ],
+          [
+            173,
+            133,
+            102,
+            3
+          ],
+          [
+            197,
+            149,
+            113,
+            3
+          ],
+          [
+            145,
+            87,
+            54,
+            2.5
+          ],
+          [
+            150,
+            101,
+            73,
+            2
+          ],
+          [
+            190,
+            96,
+            40,
+            0.8
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "tone_match": {
+          "sigma_L": 16.0,
+          "cov": 0.85,
+          "shade": 0.8,
+          "parts": [
+            "top"
+          ]
+        }
+      },
+      "light_garment": {
+        "top": [
+          [
+            220,
+            203,
+            183,
+            3
+          ],
+          [
+            252,
+            250,
+            245,
+            3
+          ],
+          [
+            236,
+            226,
+            212,
+            2
+          ],
+          [
+            191,
+            167,
+            144,
+            1.2
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "tone_match": {
+          "sigma_L": 16.0,
+          "cov": 0.85,
+          "shade": 0.8,
+          "parts": [
+            "top"
+          ]
+        },
+        "gain": 1.25
+      },
+      "fringe": {
+        "top": [
+          [
+            45,
+            31,
+            26,
+            4
+          ],
+          [
+            93,
+            81,
+            74,
+            2.5
+          ],
+          [
+            152,
+            136,
+            121,
+            1.5
+          ],
+          [
+            201,
+            67,
+            29,
+            0.8
+          ],
+          [
+            190,
+            30,
+            34,
+            1
+          ],
+          [
+            222,
+            210,
+            196,
+            1.0
+          ],
+          [
+            30,
+            30,
+            34,
+            3
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ]
+      },
+      "skin_light": {
+        "top": [
+          [
+            226,
+            202,
+            176,
+            4
+          ],
+          [
+            205,
+            170,
+            138,
+            3
+          ],
+          [
+            252,
+            250,
+            243,
+            2
+          ],
+          [
+            236,
+            214,
+            188,
+            2
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "tone_match": {
+          "sigma_L": 16.0,
+          "cov": 0.85,
+          "shade": 0.8,
+          "parts": [
+            "top"
+          ]
+        },
+        "gain": 1.25
+      },
+      "ink": {
+        "top": [
+          [
+            34,
+            23,
+            18,
+            4
+          ],
+          [
+            17,
+            12,
+            10,
+            3
+          ],
+          [
+            50,
+            34,
+            26,
+            2
+          ]
+        ],
+        "bottom": [
+          [
+            150,
+            150,
+            156,
+            4
+          ],
+          [
+            120,
+            118,
+            116,
+            2
+          ]
+        ],
+        "skin": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "hair": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "shoes": [
+          [
+            128,
+            128,
+            128,
+            1
+          ]
+        ],
+        "tone_match": {
+          "sigma_L": 16.0,
+          "cov": 0.85,
+          "shade": 0.8,
+          "parts": [
+            "top"
+          ]
+        }
+      }
+    },
+    "accent_rule": "accent_group(source garment median colour)",
+    "embedded": true,
+    "accent_params": {
+      "min_saturation": 0.75,
+      "light_weight": 0.5,
+      "dark_weight": 0.7,
+      "tint_weight": 0.8
+    }
+  },
+  "placement": {
+    "relax_iters": 3,
+    "relax_step": 0.6,
+    "min_sep": 0.3,
+    "note": "min_sep in units of motif height (ground footprint), not a full-height disk",
+    "size_law": {
+      "kind": "loguniform",
+      "tail_p": 0.06,
+      "tail_scale": [
+        1.3,
+        1.7
+      ]
+    }
+  },
+  "optimization": {
+    "scales": [
+      0.003,
+      0.007,
+      0.015
+    ],
+    "scale_weights": [
+      0.3,
+      0.45,
+      0.25
+    ],
+    "b_edge": 0.5,
+    "edge_scale": 0.0035,
+    "tile": 0.03,
+    "residual_threshold": 0.015,
+    "iterations": 10,
+    "seconds": 600,
+    "min_rel_improvement": 0.002,
+    "note": "scales are Gaussian sigmas in canvas units (~0.5x, 1x, 2x face-motif height)"
+  },
+  "scatter": {
+    "heights": [
+      0.0085,
+      0.0115
+    ],
+    "near_density": 3600,
+    "far_density": 560,
+    "decay": 0.05,
+    "note": "filled in Stage 5",
+    "min_sep": 1.2,
+    "inside_fraction": 0.0,
+    "inside_min_T": 0.82,
+    "inside_clear": 0.012
+  },
+  "accent": {},
+  "calibration": {
+    "coverage_lookup": "crowd_art/style/calibration/coverage_people_atlas_v2_v5.json"
+  },
+  "notes": "pin_nails v2 (+eye lift): new models, goal palettes, tone-matched colours. Fitted on one goal image; not validated.",
+  "schema_version": 1
+}

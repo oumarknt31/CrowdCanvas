@@ -1,0 +1,5584 @@
+{
+ "atlas_id": "butterflies_atlas_v2",
+ "atlas_hash": "bf27fdfbf376e803e37a7165b8bbfb65d4619a276ea4c08715af1a84fd398793",
+ "parts": [
+  "top",
+  "bottom",
+  "skin",
+  "hair",
+  "shoes"
+ ],
+ "albedo": 0.8,
+ "n_assets": 96,
+ "convention": "Q,alpha premultiplied linear; shadow = ground opacity",
+ "assets": [
+  {
+   "asset_id": "monarch_open_h000",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    151,
+    212
+   ],
+   "anchor_px": [
+    103.8181824684143,
+    72.59732341766357
+   ],
+   "figure_height_px": 137.0,
+   "bbox_px": [
+    3,
+    3,
+    205,
+    140
+   ],
+   "footprint_radius_px": 89.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h030",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    198,
+    211
+   ],
+   "anchor_px": [
+    115.8181824684143,
+    105.59732341766357
+   ],
+   "figure_height_px": 182.0,
+   "bbox_px": [
+    3,
+    3,
+    204,
+    185
+   ],
+   "footprint_radius_px": 101.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h060",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    211,
+    197
+   ],
+   "anchor_px": [
+    102.8181824684143,
+    118.59732341766357
+   ],
+   "figure_height_px": 195.0,
+   "bbox_px": [
+    3,
+    3,
+    191,
+    198
+   ],
+   "footprint_radius_px": 78.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h090",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    211,
+    150
+   ],
+   "anchor_px": [
+    68.8181824684143,
+    106.59732341766357
+   ],
+   "figure_height_px": 195.0,
+   "bbox_px": [
+    3,
+    3,
+    144,
+    198
+   ],
+   "footprint_radius_px": 70.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h120",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    211,
+    197
+   ],
+   "anchor_px": [
+    102.8181824684143,
+    94.59732341766357
+   ],
+   "figure_height_px": 195.0,
+   "bbox_px": [
+    3,
+    3,
+    191,
+    198
+   ],
+   "footprint_radius_px": 86.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h150",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    197,
+    211
+   ],
+   "anchor_px": [
+    115.8181824684143,
+    93.59732341766357
+   ],
+   "figure_height_px": 180.0,
+   "bbox_px": [
+    3,
+    3,
+    204,
+    183
+   ],
+   "footprint_radius_px": 102.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h180",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    151,
+    212
+   ],
+   "anchor_px": [
+    103.8181824684143,
+    80.59732341766357
+   ],
+   "figure_height_px": 136.0,
+   "bbox_px": [
+    3,
+    3,
+    205,
+    139
+   ],
+   "footprint_radius_px": 75.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h210",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    197,
+    212
+   ],
+   "anchor_px": [
+    91.8181824684143,
+    93.59732341766357
+   ],
+   "figure_height_px": 180.0,
+   "bbox_px": [
+    3,
+    3,
+    205,
+    183
+   ],
+   "footprint_radius_px": 102.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h240",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    211,
+    197
+   ],
+   "anchor_px": [
+    90.8181824684143,
+    94.59732341766357
+   ],
+   "figure_height_px": 195.0,
+   "bbox_px": [
+    3,
+    3,
+    190,
+    198
+   ],
+   "footprint_radius_px": 88.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h270",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    211,
+    150
+   ],
+   "anchor_px": [
+    77.8181824684143,
+    106.59732341766357
+   ],
+   "figure_height_px": 195.0,
+   "bbox_px": [
+    3,
+    3,
+    144,
+    198
+   ],
+   "footprint_radius_px": 69.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h300",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    211,
+    198
+   ],
+   "anchor_px": [
+    91.8181824684143,
+    118.59732341766357
+   ],
+   "figure_height_px": 196.0,
+   "bbox_px": [
+    3,
+    3,
+    191,
+    199
+   ],
+   "footprint_radius_px": 79.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_open_h330",
+   "family": "butterflies",
+   "model_id": "monarch_open",
+   "pose": "open",
+   "body": "monarch",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    197,
+    212
+   ],
+   "anchor_px": [
+    91.8181824684143,
+    105.59732341766357
+   ],
+   "figure_height_px": 182.0,
+   "bbox_px": [
+    3,
+    3,
+    205,
+    185
+   ],
+   "footprint_radius_px": 102.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h000",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    164,
+    182
+   ],
+   "anchor_px": [
+    85.8181824684143,
+    86.59732341766357
+   ],
+   "figure_height_px": 142.0,
+   "bbox_px": [
+    3,
+    3,
+    169,
+    145
+   ],
+   "footprint_radius_px": 73.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h030",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    203,
+    197
+   ],
+   "anchor_px": [
+    104.8181824684143,
+    113.59732341766357
+   ],
+   "figure_height_px": 179.0,
+   "bbox_px": [
+    3,
+    3,
+    186,
+    182
+   ],
+   "footprint_radius_px": 93.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h060",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    208,
+    193
+   ],
+   "anchor_px": [
+    101.8181824684143,
+    117.59732341766357
+   ],
+   "figure_height_px": 181.0,
+   "bbox_px": [
+    3,
+    3,
+    183,
+    184
+   ],
+   "footprint_radius_px": 88.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h090",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    193,
+    153
+   ],
+   "anchor_px": [
+    73.8181824684143,
+    99.59732341766357
+   ],
+   "figure_height_px": 161.0,
+   "bbox_px": [
+    3,
+    3,
+    144,
+    164
+   ],
+   "footprint_radius_px": 68.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h120",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    207,
+    194
+   ],
+   "anchor_px": [
+    101.8181824684143,
+    94.59732341766357
+   ],
+   "figure_height_px": 175.0,
+   "bbox_px": [
+    3,
+    3,
+    183,
+    178
+   ],
+   "footprint_radius_px": 87.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h150",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    202,
+    198
+   ],
+   "anchor_px": [
+    105.8181824684143,
+    93.59732341766357
+   ],
+   "figure_height_px": 171.0,
+   "bbox_px": [
+    3,
+    3,
+    188,
+    174
+   ],
+   "footprint_radius_px": 95.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h180",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    162,
+    181
+   ],
+   "anchor_px": [
+    85.8181824684143,
+    80.59732341766357
+   ],
+   "figure_height_px": 136.0,
+   "bbox_px": [
+    3,
+    3,
+    169,
+    139
+   ],
+   "footprint_radius_px": 71.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h210",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    203,
+    200
+   ],
+   "anchor_px": [
+    84.8181824684143,
+    94.59732341766357
+   ],
+   "figure_height_px": 172.0,
+   "bbox_px": [
+    3,
+    3,
+    187,
+    175
+   ],
+   "footprint_radius_px": 91.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h240",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    208,
+    195
+   ],
+   "anchor_px": [
+    84.8181824684143,
+    95.59732341766357
+   ],
+   "figure_height_px": 176.0,
+   "bbox_px": [
+    3,
+    3,
+    183,
+    179
+   ],
+   "footprint_radius_px": 94.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h270",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    194,
+    156
+   ],
+   "anchor_px": [
+    73.8181824684143,
+    99.59732341766357
+   ],
+   "figure_height_px": 161.0,
+   "bbox_px": [
+    3,
+    3,
+    145,
+    164
+   ],
+   "footprint_radius_px": 65.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h300",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    208,
+    195
+   ],
+   "anchor_px": [
+    84.8181824684143,
+    117.59732341766357
+   ],
+   "figure_height_px": 181.0,
+   "bbox_px": [
+    3,
+    3,
+    183,
+    184
+   ],
+   "footprint_radius_px": 84.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "monarch_raised_h330",
+   "family": "butterflies",
+   "model_id": "monarch_raised",
+   "pose": "raised",
+   "body": "monarch",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    203,
+    200
+   ],
+   "anchor_px": [
+    84.8181824684143,
+    113.59732341766357
+   ],
+   "figure_height_px": 179.0,
+   "bbox_px": [
+    3,
+    3,
+    187,
+    182
+   ],
+   "footprint_radius_px": 96.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h000",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    154,
+    220
+   ],
+   "anchor_px": [
+    107.8181824684143,
+    72.59732341766357
+   ],
+   "figure_height_px": 140.0,
+   "bbox_px": [
+    3,
+    3,
+    213,
+    143
+   ],
+   "footprint_radius_px": 102.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h030",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    201,
+    220
+   ],
+   "anchor_px": [
+    117.8181824684143,
+    103.59732341766357
+   ],
+   "figure_height_px": 185.0,
+   "bbox_px": [
+    3,
+    3,
+    213,
+    188
+   ],
+   "footprint_radius_px": 106.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h060",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    220,
+    200
+   ],
+   "anchor_px": [
+    99.8181824684143,
+    120.59732341766357
+   ],
+   "figure_height_px": 204.0,
+   "bbox_px": [
+    3,
+    3,
+    193,
+    207
+   ],
+   "footprint_radius_px": 81.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h090",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    219,
+    153
+   ],
+   "anchor_px": [
+    68.8181824684143,
+    110.59732341766357
+   ],
+   "figure_height_px": 202.0,
+   "bbox_px": [
+    3,
+    3,
+    147,
+    205
+   ],
+   "footprint_radius_px": 71.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h120",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    220,
+    201
+   ],
+   "anchor_px": [
+    100.8181824684143,
+    101.59732341766357
+   ],
+   "figure_height_px": 203.0,
+   "bbox_px": [
+    3,
+    3,
+    195,
+    206
+   ],
+   "footprint_radius_px": 87.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h150",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    200,
+    220
+   ],
+   "anchor_px": [
+    117.8181824684143,
+    98.59732341766357
+   ],
+   "figure_height_px": 183.0,
+   "bbox_px": [
+    3,
+    3,
+    213,
+    186
+   ],
+   "footprint_radius_px": 106.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h180",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    154,
+    220
+   ],
+   "anchor_px": [
+    107.8181824684143,
+    83.59732341766357
+   ],
+   "figure_height_px": 139.0,
+   "bbox_px": [
+    3,
+    3,
+    213,
+    142
+   ],
+   "footprint_radius_px": 89.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h210",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    201,
+    219
+   ],
+   "anchor_px": [
+    97.8181824684143,
+    99.59732341766357
+   ],
+   "figure_height_px": 184.0,
+   "bbox_px": [
+    3,
+    3,
+    212,
+    187
+   ],
+   "footprint_radius_px": 106.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h240",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    219,
+    201
+   ],
+   "anchor_px": [
+    96.8181824684143,
+    100.59732341766357
+   ],
+   "figure_height_px": 202.0,
+   "bbox_px": [
+    3,
+    3,
+    194,
+    205
+   ],
+   "footprint_radius_px": 89.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h270",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    219,
+    153
+   ],
+   "anchor_px": [
+    80.8181824684143,
+    110.59732341766357
+   ],
+   "figure_height_px": 202.0,
+   "bbox_px": [
+    3,
+    3,
+    147,
+    205
+   ],
+   "footprint_radius_px": 70.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h300",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    219,
+    201
+   ],
+   "anchor_px": [
+    96.8181824684143,
+    119.59732341766357
+   ],
+   "figure_height_px": 203.0,
+   "bbox_px": [
+    3,
+    3,
+    194,
+    206
+   ],
+   "footprint_radius_px": 81.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_open_h330",
+   "family": "butterflies",
+   "model_id": "morpho_open",
+   "pose": "open",
+   "body": "morpho",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    200,
+    219
+   ],
+   "anchor_px": [
+    97.8181824684143,
+    102.59732341766357
+   ],
+   "figure_height_px": 185.0,
+   "bbox_px": [
+    3,
+    3,
+    212,
+    188
+   ],
+   "footprint_radius_px": 104.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h000",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    164,
+    190
+   ],
+   "anchor_px": [
+    89.8181824684143,
+    83.59732341766357
+   ],
+   "figure_height_px": 141.0,
+   "bbox_px": [
+    3,
+    3,
+    177,
+    144
+   ],
+   "footprint_radius_px": 85.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h030",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    207,
+    205
+   ],
+   "anchor_px": [
+    106.8181824684143,
+    111.59732341766357
+   ],
+   "figure_height_px": 181.0,
+   "bbox_px": [
+    3,
+    3,
+    194,
+    184
+   ],
+   "footprint_radius_px": 97.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h060",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    216,
+    197
+   ],
+   "anchor_px": [
+    99.8181824684143,
+    119.59732341766357
+   ],
+   "figure_height_px": 187.0,
+   "bbox_px": [
+    3,
+    3,
+    187,
+    190
+   ],
+   "footprint_radius_px": 88.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h090",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    202,
+    154
+   ],
+   "anchor_px": [
+    71.8181824684143,
+    103.59732341766357
+   ],
+   "figure_height_px": 168.0,
+   "bbox_px": [
+    3,
+    3,
+    145,
+    171
+   ],
+   "footprint_radius_px": 70.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h120",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    216,
+    197
+   ],
+   "anchor_px": [
+    99.8181824684143,
+    101.59732341766357
+   ],
+   "figure_height_px": 183.0,
+   "bbox_px": [
+    3,
+    3,
+    186,
+    186
+   ],
+   "footprint_radius_px": 88.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h150",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    206,
+    205
+   ],
+   "anchor_px": [
+    106.8181824684143,
+    99.59732341766357
+   ],
+   "figure_height_px": 175.0,
+   "bbox_px": [
+    3,
+    3,
+    194,
+    178
+   ],
+   "footprint_radius_px": 99.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h180",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    163,
+    190
+   ],
+   "anchor_px": [
+    89.8181824684143,
+    84.59732341766357
+   ],
+   "figure_height_px": 140.0,
+   "bbox_px": [
+    3,
+    3,
+    177,
+    143
+   ],
+   "footprint_radius_px": 80.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h210",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    206,
+    207
+   ],
+   "anchor_px": [
+    89.8181824684143,
+    99.59732341766357
+   ],
+   "figure_height_px": 175.0,
+   "bbox_px": [
+    3,
+    3,
+    194,
+    178
+   ],
+   "footprint_radius_px": 96.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h240",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    215,
+    198
+   ],
+   "anchor_px": [
+    89.8181824684143,
+    100.59732341766357
+   ],
+   "figure_height_px": 182.0,
+   "bbox_px": [
+    3,
+    3,
+    186,
+    185
+   ],
+   "footprint_radius_px": 95.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h270",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    202,
+    156
+   ],
+   "anchor_px": [
+    75.8181824684143,
+    103.59732341766357
+   ],
+   "figure_height_px": 168.0,
+   "bbox_px": [
+    3,
+    3,
+    145,
+    171
+   ],
+   "footprint_radius_px": 67.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h300",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    216,
+    198
+   ],
+   "anchor_px": [
+    89.8181824684143,
+    119.59732341766357
+   ],
+   "figure_height_px": 188.0,
+   "bbox_px": [
+    3,
+    3,
+    187,
+    191
+   ],
+   "footprint_radius_px": 84.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "morpho_raised_h330",
+   "family": "butterflies",
+   "model_id": "morpho_raised",
+   "pose": "raised",
+   "body": "morpho",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    207,
+    208
+   ],
+   "anchor_px": [
+    90.8181824684143,
+    111.59732341766357
+   ],
+   "figure_height_px": 181.0,
+   "bbox_px": [
+    3,
+    3,
+    195,
+    184
+   ],
+   "footprint_radius_px": 100.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h000",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    137,
+    187
+   ],
+   "anchor_px": [
+    91.8181824684143,
+    72.59732341766357
+   ],
+   "figure_height_px": 123.0,
+   "bbox_px": [
+    3,
+    3,
+    180,
+    126
+   ],
+   "footprint_radius_px": 83.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h030",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    169,
+    182
+   ],
+   "anchor_px": [
+    100.8181824684143,
+    91.59732341766357
+   ],
+   "figure_height_px": 154.0,
+   "bbox_px": [
+    3,
+    3,
+    175,
+    157
+   ],
+   "footprint_radius_px": 87.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h060",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    183,
+    169
+   ],
+   "anchor_px": [
+    88.8181824684143,
+    103.59732341766357
+   ],
+   "figure_height_px": 167.0,
+   "bbox_px": [
+    3,
+    3,
+    162,
+    170
+   ],
+   "footprint_radius_px": 71.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h090",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    187,
+    135
+   ],
+   "anchor_px": [
+    68.8181824684143,
+    94.59732341766357
+   ],
+   "figure_height_px": 171.0,
+   "bbox_px": [
+    3,
+    3,
+    129,
+    174
+   ],
+   "footprint_radius_px": 63.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h120",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    182,
+    169
+   ],
+   "anchor_px": [
+    88.8181824684143,
+    80.59732341766357
+   ],
+   "figure_height_px": 166.0,
+   "bbox_px": [
+    3,
+    3,
+    162,
+    169
+   ],
+   "footprint_radius_px": 72.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h150",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    169,
+    182
+   ],
+   "anchor_px": [
+    100.8181824684143,
+    79.59732341766357
+   ],
+   "figure_height_px": 153.0,
+   "bbox_px": [
+    3,
+    3,
+    176,
+    156
+   ],
+   "footprint_radius_px": 87.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h180",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    136,
+    186
+   ],
+   "anchor_px": [
+    90.8181824684143,
+    65.59732341766357
+   ],
+   "figure_height_px": 121.0,
+   "bbox_px": [
+    3,
+    3,
+    179,
+    124
+   ],
+   "footprint_radius_px": 71.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h210",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    169,
+    182
+   ],
+   "anchor_px": [
+    77.8181824684143,
+    79.59732341766357
+   ],
+   "figure_height_px": 153.0,
+   "bbox_px": [
+    3,
+    3,
+    175,
+    156
+   ],
+   "footprint_radius_px": 87.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h240",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    182,
+    169
+   ],
+   "anchor_px": [
+    76.8181824684143,
+    80.59732341766357
+   ],
+   "figure_height_px": 166.0,
+   "bbox_px": [
+    3,
+    3,
+    163,
+    169
+   ],
+   "footprint_radius_px": 74.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h270",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    187,
+    136
+   ],
+   "anchor_px": [
+    63.81818246841431,
+    94.59732341766357
+   ],
+   "figure_height_px": 171.0,
+   "bbox_px": [
+    3,
+    3,
+    130,
+    174
+   ],
+   "footprint_radius_px": 62.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h300",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    183,
+    169
+   ],
+   "anchor_px": [
+    76.8181824684143,
+    103.59732341766357
+   ],
+   "figure_height_px": 167.0,
+   "bbox_px": [
+    3,
+    3,
+    163,
+    170
+   ],
+   "footprint_radius_px": 71.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_open_h330",
+   "family": "butterflies",
+   "model_id": "pieris_open",
+   "pose": "open",
+   "body": "pieris",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    169,
+    182
+   ],
+   "anchor_px": [
+    77.8181824684143,
+    91.59732341766357
+   ],
+   "figure_height_px": 155.0,
+   "bbox_px": [
+    3,
+    3,
+    175,
+    158
+   ],
+   "footprint_radius_px": 87.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h000",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    138,
+    161
+   ],
+   "anchor_px": [
+    75.8181824684143,
+    74.59732341766357
+   ],
+   "figure_height_px": 119.0,
+   "bbox_px": [
+    3,
+    3,
+    149,
+    122
+   ],
+   "footprint_radius_px": 69.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h030",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    174,
+    171
+   ],
+   "anchor_px": [
+    91.8181824684143,
+    98.59732341766357
+   ],
+   "figure_height_px": 151.0,
+   "bbox_px": [
+    3,
+    3,
+    161,
+    154
+   ],
+   "footprint_radius_px": 80.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h060",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    180,
+    165
+   ],
+   "anchor_px": [
+    87.8181824684143,
+    102.59732341766357
+   ],
+   "figure_height_px": 155.0,
+   "bbox_px": [
+    3,
+    3,
+    155,
+    158
+   ],
+   "footprint_radius_px": 74.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h090",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    172,
+    134
+   ],
+   "anchor_px": [
+    68.8181824684143,
+    88.59732341766357
+   ],
+   "figure_height_px": 142.0,
+   "bbox_px": [
+    3,
+    3,
+    125,
+    145
+   ],
+   "footprint_radius_px": 60.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h120",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    180,
+    165
+   ],
+   "anchor_px": [
+    87.8181824684143,
+    81.59732341766357
+   ],
+   "figure_height_px": 150.0,
+   "bbox_px": [
+    3,
+    3,
+    155,
+    153
+   ],
+   "footprint_radius_px": 73.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h150",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    174,
+    171
+   ],
+   "anchor_px": [
+    91.8181824684143,
+    79.59732341766357
+   ],
+   "figure_height_px": 145.0,
+   "bbox_px": [
+    3,
+    3,
+    161,
+    148
+   ],
+   "footprint_radius_px": 82.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h180",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    137,
+    162
+   ],
+   "anchor_px": [
+    76.8181824684143,
+    66.59732341766357
+   ],
+   "figure_height_px": 122.0,
+   "bbox_px": [
+    3,
+    3,
+    150,
+    125
+   ],
+   "footprint_radius_px": 63.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h210",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    174,
+    172
+   ],
+   "anchor_px": [
+    71.8181824684143,
+    79.59732341766357
+   ],
+   "figure_height_px": 145.0,
+   "bbox_px": [
+    3,
+    3,
+    160,
+    148
+   ],
+   "footprint_radius_px": 78.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h240",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    180,
+    167
+   ],
+   "anchor_px": [
+    70.8181824684143,
+    81.59732341766357
+   ],
+   "figure_height_px": 150.0,
+   "bbox_px": [
+    3,
+    3,
+    156,
+    153
+   ],
+   "footprint_radius_px": 80.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h270",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    172,
+    132
+   ],
+   "anchor_px": [
+    59.81818246841431,
+    88.59732341766357
+   ],
+   "figure_height_px": 142.0,
+   "bbox_px": [
+    3,
+    3,
+    126,
+    145
+   ],
+   "footprint_radius_px": 61.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h300",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    180,
+    167
+   ],
+   "anchor_px": [
+    70.8181824684143,
+    102.59732341766357
+   ],
+   "figure_height_px": 155.0,
+   "bbox_px": [
+    3,
+    3,
+    156,
+    158
+   ],
+   "footprint_radius_px": 70.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "pieris_raised_h330",
+   "family": "butterflies",
+   "model_id": "pieris_raised",
+   "pose": "raised",
+   "body": "pieris",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    174,
+    172
+   ],
+   "anchor_px": [
+    71.8181824684143,
+    98.59732341766357
+   ],
+   "figure_height_px": 151.0,
+   "bbox_px": [
+    3,
+    3,
+    160,
+    154
+   ],
+   "footprint_radius_px": 82.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h000",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    179,
+    216
+   ],
+   "anchor_px": [
+    105.8181824684143,
+    75.59732341766357
+   ],
+   "figure_height_px": 166.0,
+   "bbox_px": [
+    3,
+    3,
+    209,
+    169
+   ],
+   "footprint_radius_px": 88.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h030",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    217,
+    209
+   ],
+   "anchor_px": [
+    121.8181824684143,
+    111.59732341766357
+   ],
+   "figure_height_px": 204.0,
+   "bbox_px": [
+    3,
+    3,
+    202,
+    207
+   ],
+   "footprint_radius_px": 100.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h060",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    208,
+    217
+   ],
+   "anchor_px": [
+    108.8181824684143,
+    123.59732341766357
+   ],
+   "figure_height_px": 193.0,
+   "bbox_px": [
+    3,
+    3,
+    212,
+    196
+   ],
+   "footprint_radius_px": 77.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h090",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    215,
+    178
+   ],
+   "anchor_px": [
+    71.8181824684143,
+    108.59732341766357
+   ],
+   "figure_height_px": 198.0,
+   "bbox_px": [
+    3,
+    3,
+    173,
+    201
+   ],
+   "footprint_radius_px": 84.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h120",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    209,
+    217
+   ],
+   "anchor_px": [
+    108.8181824684143,
+    86.59732341766357
+   ],
+   "figure_height_px": 192.0,
+   "bbox_px": [
+    3,
+    3,
+    212,
+    195
+   ],
+   "footprint_radius_px": 98.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h150",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    217,
+    209
+   ],
+   "anchor_px": [
+    121.8181824684143,
+    107.59732341766357
+   ],
+   "figure_height_px": 200.0,
+   "bbox_px": [
+    3,
+    3,
+    202,
+    203
+   ],
+   "footprint_radius_px": 101.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h180",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    178,
+    215
+   ],
+   "anchor_px": [
+    105.8181824684143,
+    104.59732341766357
+   ],
+   "figure_height_px": 161.0,
+   "bbox_px": [
+    3,
+    3,
+    209,
+    164
+   ],
+   "footprint_radius_px": 70.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h210",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    216,
+    209
+   ],
+   "anchor_px": [
+    83.8181824684143,
+    106.59732341766357
+   ],
+   "figure_height_px": 199.0,
+   "bbox_px": [
+    3,
+    3,
+    202,
+    202
+   ],
+   "footprint_radius_px": 101.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h240",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    209,
+    218
+   ],
+   "anchor_px": [
+    105.8181824684143,
+    86.59732341766357
+   ],
+   "figure_height_px": 192.0,
+   "bbox_px": [
+    3,
+    3,
+    212,
+    195
+   ],
+   "footprint_radius_px": 100.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h270",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    215,
+    179
+   ],
+   "anchor_px": [
+    103.8181824684143,
+    108.59732341766357
+   ],
+   "figure_height_px": 198.0,
+   "bbox_px": [
+    3,
+    3,
+    172,
+    201
+   ],
+   "footprint_radius_px": 83.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h300",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    208,
+    218
+   ],
+   "anchor_px": [
+    105.8181824684143,
+    123.59732341766357
+   ],
+   "figure_height_px": 193.0,
+   "bbox_px": [
+    3,
+    3,
+    211,
+    196
+   ],
+   "footprint_radius_px": 79.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_open_h330",
+   "family": "butterflies",
+   "model_id": "swallow_open",
+   "pose": "open",
+   "body": "swallow",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    217,
+    209
+   ],
+   "anchor_px": [
+    83.8181824684143,
+    111.59732341766357
+   ],
+   "figure_height_px": 204.0,
+   "bbox_px": [
+    3,
+    3,
+    202,
+    207
+   ],
+   "footprint_radius_px": 101.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h000",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 0.0,
+   "sprite_size": [
+    195,
+    183
+   ],
+   "anchor_px": [
+    86.8181824684143,
+    92.59732341766357
+   ],
+   "figure_height_px": 174.0,
+   "bbox_px": [
+    3,
+    3,
+    171,
+    177
+   ],
+   "footprint_radius_px": 72.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h030",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 30.0,
+   "sprite_size": [
+    226,
+    198
+   ],
+   "anchor_px": [
+    109.8181824684143,
+    119.59732341766357
+   ],
+   "figure_height_px": 206.0,
+   "bbox_px": [
+    3,
+    3,
+    190,
+    209
+   ],
+   "footprint_radius_px": 91.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h060",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 60.0,
+   "sprite_size": [
+    209,
+    218
+   ],
+   "anchor_px": [
+    107.8181824684143,
+    122.59732341766357
+   ],
+   "figure_height_px": 188.0,
+   "bbox_px": [
+    3,
+    3,
+    210,
+    191
+   ],
+   "footprint_radius_px": 97.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h090",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 90.0,
+   "sprite_size": [
+    195,
+    186
+   ],
+   "anchor_px": [
+    80.8181824684143,
+    100.59732341766357
+   ],
+   "figure_height_px": 163.0,
+   "bbox_px": [
+    3,
+    3,
+    178,
+    166
+   ],
+   "footprint_radius_px": 77.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h120",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 120.0,
+   "sprite_size": [
+    206,
+    218
+   ],
+   "anchor_px": [
+    107.8181824684143,
+    89.59732341766357
+   ],
+   "figure_height_px": 174.0,
+   "bbox_px": [
+    3,
+    3,
+    210,
+    177
+   ],
+   "footprint_radius_px": 101.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h150",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 150.0,
+   "sprite_size": [
+    225,
+    198
+   ],
+   "anchor_px": [
+    109.8181824684143,
+    110.59732341766357
+   ],
+   "figure_height_px": 194.0,
+   "bbox_px": [
+    3,
+    3,
+    190,
+    197
+   ],
+   "footprint_radius_px": 93.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h180",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 180.0,
+   "sprite_size": [
+    194,
+    183
+   ],
+   "anchor_px": [
+    86.8181824684143,
+    106.59732341766357
+   ],
+   "figure_height_px": 164.0,
+   "bbox_px": [
+    3,
+    3,
+    171,
+    167
+   ],
+   "footprint_radius_px": 65.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h210",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 210.0,
+   "sprite_size": [
+    225,
+    203
+   ],
+   "anchor_px": [
+    83.8181824684143,
+    110.59732341766357
+   ],
+   "figure_height_px": 194.0,
+   "bbox_px": [
+    3,
+    3,
+    191,
+    197
+   ],
+   "footprint_radius_px": 89.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h240",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 240.0,
+   "sprite_size": [
+    206,
+    222
+   ],
+   "anchor_px": [
+    104.8181824684143,
+    89.59732341766357
+   ],
+   "figure_height_px": 174.0,
+   "bbox_px": [
+    3,
+    3,
+    210,
+    177
+   ],
+   "footprint_radius_px": 107.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h270",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 270.0,
+   "sprite_size": [
+    195,
+    189
+   ],
+   "anchor_px": [
+    99.8181824684143,
+    100.59732341766357
+   ],
+   "figure_height_px": 162.0,
+   "bbox_px": [
+    3,
+    3,
+    178,
+    165
+   ],
+   "footprint_radius_px": 74.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h300",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 300.0,
+   "sprite_size": [
+    209,
+    222
+   ],
+   "anchor_px": [
+    104.8181824684143,
+    122.59732341766357
+   ],
+   "figure_height_px": 188.0,
+   "bbox_px": [
+    3,
+    3,
+    210,
+    191
+   ],
+   "footprint_radius_px": 96.5,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  },
+  {
+   "asset_id": "swallow_raised_h330",
+   "family": "butterflies",
+   "model_id": "swallow_raised",
+   "pose": "raised",
+   "body": "swallow",
+   "heading_deg": 330.0,
+   "sprite_size": [
+    227,
+    202
+   ],
+   "anchor_px": [
+    82.8181824684143,
+    119.59732341766357
+   ],
+   "figure_height_px": 206.0,
+   "bbox_px": [
+    3,
+    3,
+    190,
+    209
+   ],
+   "footprint_radius_px": 94.0,
+   "channels": [
+    "Q_top",
+    "Q_bottom",
+    "Q_skin",
+    "Q_hair",
+    "Q_shoes",
+    "alpha",
+    "shadow"
+   ],
+   "color_space": "srgb_encoded_png_straight_alpha_on_disk; linear_premultiplied_in_memory",
+   "camera_version": "ortho_v1_elev75",
+   "light_version": "sun_v3_screen48_len082",
+   "asset_version": "butterflies_atlas_v2",
+   "elevation_deg": 75.0,
+   "sun": {
+    "sun_elevation_deg": 77.78956544960548,
+    "ground_dir": [
+     0.656246728917374,
+     -0.754546374178053
+    ],
+    "light_dir": [
+     0.13879801332950592,
+     -0.15958866477012634,
+     -0.9773774147033691
+    ],
+    "energy": 3.200000047683716,
+    "angle_deg": 3.0
+   },
+   "wardrobe": {
+    "sleeve": null,
+    "legwear": null,
+    "hair": null
+   },
+   "blender": "5.2.3 LTS"
+  }
+ ]
+}

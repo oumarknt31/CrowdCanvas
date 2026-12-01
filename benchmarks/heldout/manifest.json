@@ -1,0 +1,94 @@
+{
+ "split": "heldout",
+ "purpose": "evaluation only; never used to fit the frozen preset",
+ "items": [
+  {
+   "file": "hel_00.jpg",
+   "title": "File:Nicole Mann portrait with Boeing flight suit.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Nicole_Mann_portrait_with_Boeing_flight_suit.jpg/1920px-Nicole_Mann_portrait_with_Boeing_flight_suit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Nicole_Mann_portrait_with_Boeing_flight_suit.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://images.nasa.gov/details-jsc2019e026848_alt\">https://images.nasa.gov/details-jsc2019e026848_alt</a>",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q117456812\" class=\"extiw\" title=\"d:Q117456812\"><span title=\"American photographer\">Robert Markowitz</span></a></bdi>",
+   "sha256": "0fe2ca7b06613219104c363758c775096d5ca878dfc359543bc9ace813dd3668",
+   "bytes": 721836
+  },
+  {
+   "file": "hel_01.jpg",
+   "title": "File:Ilan Ramon, NASA photo portrait in orange suit.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ilan_Ramon%2C_NASA_photo_portrait_in_orange_suit.jpg/1920px-Ilan_Ramon%2C_NASA_photo_portrait_in_orange_suit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ilan_Ramon,_NASA_photo_portrait_in_orange_suit.jpg",
+   "license": "Public domain",
+   "credit": "<p><a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://science.ksc.nasa.gov/shuttle/missions/sts-107/images/high/KSC-02PP-0490.jpg\" href=\"https://science.ksc.nasa.gov/shuttle/mission",
+   "artist": "NASA",
+   "sha256": "c1299e3e8d1e765cb3ac822758fc44a32264e130f2d3cfa997834e9d70c6ceee",
+   "bytes": 1036130
+  },
+  {
+   "file": "hel_02.jpg",
+   "title": "File:Laurel Clark, NASA photo portrait in blue suit.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Laurel_Clark%2C_NASA_photo_portrait_in_blue_suit.jpg/1920px-Laurel_Clark%2C_NASA_photo_portrait_in_blue_suit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Laurel_Clark,_NASA_photo_portrait_in_blue_suit.jpg",
+   "license": "Public domain",
+   "credit": "<p><a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://science.ksc.nasa.gov/shuttle/missions/sts-107/images/high/KSC-02PD-1055.jpg\" href=\"https://science.ksc.nasa.gov/shuttle/mission",
+   "artist": "NASA",
+   "sha256": "cbee4b878f78a5ea4e88ae90e6d4ac4677ecfe3c3bba0dae1690337b275e7f29",
+   "bytes": 712999
+  },
+  {
+   "file": "hel_03.jpg",
+   "title": "File:Kenneth Cockrell - Official portrait of astronaut candidate.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kenneth_Cockrell_-_Official_portrait_of_astronaut_candidate.jpg/1920px-Kenneth_Cockrell_-_Official_portrait_of_astronaut_candidate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kenneth_Cockrell_-_Official_portrait_of_astronaut_candidate.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-S90-45137\">NASA Image and Video Library</a>",
+   "artist": "NASA",
+   "sha256": "4d6649e4f928a42c2bc5b6e288153d7b880b3e0f8f24f1ff71223598c370788a",
+   "bytes": 946311
+  },
+  {
+   "file": "hel_04.jpg",
+   "title": "File:Official portrait of astronaut Pamela A. Melroy.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Official_portrait_of_astronaut_Pamela_A._Melroy.jpg/1920px-Official_portrait_of_astronaut_Pamela_A._Melroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_astronaut_Pamela_A._Melroy.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-KSC-00pp1274\">NASA Image and Video Library</a>",
+   "artist": "NASA",
+   "sha256": "3861af1c3de58545bc5b3a3987031424e5a919e2e50fb7d7444325af8333d0ff",
+   "bytes": 979386
+  },
+  {
+   "file": "hel_05.jpg",
+   "title": "File:Jessica Meir official portrait in an EMU (B&W).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Jessica_Meir_official_portrait_in_an_EMU_%28B%26W%29.jpg/1920px-Jessica_Meir_official_portrait_in_an_EMU_%28B%26W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_official_portrait_in_an_EMU_(B%26W).jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/nasa2explore/33791970868/\">https://www.flickr.com/photos/nasa2explore/33791970868/</a>",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q117448640\" class=\"extiw\" title=\"d:Q117448640\"><span title=\"NASA photographer\">Josh Valcarcel</span></a></bdi>",
+   "sha256": "d71822c55efdcf8a8d6bf048baa4efbb5fa74f2a2e742e014e7d5020a6ee5677",
+   "bytes": 863963
+  },
+  {
+   "file": "hel_06.jpg",
+   "title": "File:Curtis L. Brown - Official portrait of 1987 astronaut candidate.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Curtis_L._Brown_-_Official_portrait_of_1987_astronaut_candidate.jpg/1920px-Curtis_L._Brown_-_Official_portrait_of_1987_astronaut_candidate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Curtis_L._Brown_-_Official_portrait_of_1987_astronaut_candidate.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-s87-45891\">NASA Image and Video Library</a>",
+   "artist": "NASA",
+   "sha256": "9efee81e86efa7ed34ea262a26a5605e839c7e2d59e7833782b95d4edc57da1f",
+   "bytes": 698575
+  },
+  {
+   "file": "hel_07.jpg",
+   "title": "File:Official portrait of Astronaut Jerry M. Linenger.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Official_portrait_of_Astronaut_Jerry_M._Linenger.jpg/1920px-Official_portrait_of_Astronaut_Jerry_M._Linenger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "descriptionurl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Astronaut_Jerry_M._Linenger.jpg",
+   "license": "Public domain",
+   "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-S92-44930\">NASA Image and Video Library</a>",
+   "artist": "NASA",
+   "sha256": "63e94b3449524d1aec072325a988bdfbdcc9548f6345f55da795a35c1b17a201",
+   "bytes": 752123
+  }
+ ]
+}

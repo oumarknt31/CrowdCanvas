@@ -1,0 +1,187 @@
+{
+  "preset_id": "aerial_v4_frozen",
+  "status": "FROZEN 2026-11-20: Stage 26 after the user's third review: eyelids, lip lines, nose sides/base and jaw as files of walkers along each face's landmarks; iris and nostrils as compact dark clusters; crease drawn above the eye only; v2 hair restored; bald scalp and ear outline; teeth open per pixel; three-quarter faces framed by a turn-robust face size; tuned by eye on 17 portraits; no independent review; no accuracy claim",
+  "family": "people",
+  "atlas_id": "aerial_atlas_v1",
+  "canvas": {
+    "aspect": [
+      1,
+      1
+    ],
+    "units": "longest_edge=1, y down"
+  },
+  "background": {
+    "paper_srgb8": [
+      241,
+      238,
+      231
+    ],
+    "paper_source": "off-white plaster ground typical of painted aerial-crowd portraits (study notes, Stage 23)",
+    "texture_seed": 23,
+    "texture_tint": [
+      1.0,
+      0.99,
+      0.97
+    ],
+    "texture_octaves": [
+      {
+        "cell": 0.09,
+        "blur": 1.2,
+        "std": 2.2
+      },
+      {
+        "cell": 0.05,
+        "cell_y": 0.0045,
+        "blur": 1.0,
+        "std": 1.6
+      },
+      {
+        "cell": 0.012,
+        "cell_y": 0.0025,
+        "blur": 0.8,
+        "std": 1.4
+      },
+      {
+        "cell": 0.0012,
+        "blur": 0.6,
+        "std": 1.6
+      }
+    ]
+  },
+  "framing": {
+    "eye_mid_canvas": [
+      0.5,
+      0.38
+    ],
+    "interocular_canvas": 0.19,
+    "rotation": "none (source head angle preserved)",
+    "source": "Stage 23 study: head and shoulders centred, face about 45 % of the canvas, open ground around"
+  },
+  "light": {
+    "shadow_strength": 0.5,
+    "screen_shadow_angle_deg": 132.0,
+    "shadow_length_over_height": 1.1,
+    "note": "Long soft shadows to the lower left, baked into aerial_atlas_v1 by the Blender sun.",
+    "foreground_shadow_scale": 1.0,
+    "group_shadow_scale": {
+      "ink_f": 0.35,
+      "shirt_f": 0.35,
+      "colour_f": 0.35,
+      "accent_f": 0.35
+    }
+  },
+  "regions": {
+    "face": {
+      "illum_sigma_iod": 0.35
+    }
+  },
+  "palettes": {},
+  "placement": {
+    "engine": "aerial",
+    "aerial": {
+      "height": 0.0145,
+      "elevation": 60,
+      "pack_spacing": 0.38,
+      "spacing_power": 0.9,
+      "spacing_cap": 4.5,
+      "max_figures": 9000,
+      "local_sigma_iod": 0.22,
+      "local_gain": 0.55,
+      "tone_dark": 0.18,
+      "tone_light": 0.56,
+      "tone_power": 1.25,
+      "ridge_scales": [
+        [
+          0.18,
+          1.0
+        ],
+        [
+          0.32,
+          0.8
+        ]
+      ],
+      "ridge_lo": 0.35,
+      "ridge_hi": 0.85,
+      "ridge_weight": 1.0,
+      "outline": 0.7,
+      "face_tone_weight": 0.85,
+      "hair_floor": 0.25,
+      "clothing_weight": 0.6,
+      "dissolve_start_iod": 0.8,
+      "dissolve_len_iod": 1.5,
+      "dissolve_floor": 0.0,
+      "blur_h": 0.12,
+      "gain": 1.0,
+      "floor": 0.06,
+      "flow_sigma_h": 0.9,
+      "flow_follow": 0.85,
+      "jitter_h": 0.06,
+      "lie_share_on_lines": 0.3,
+      "lie_share": 0.01,
+      "size_sigma": 0.07,
+      "fine_scale": 0.92,
+      "shirt_share": 0.1,
+      "colour_share": 0.05,
+      "accent_purity": 0.9,
+      "strays": {
+        "count": 70,
+        "falloff": 0.22,
+        "group_share": 0.18,
+        "colour_share": 0.25,
+        "dissolve_boost": 2.5
+      },
+      "feature_gain": 0.5,
+      "mass_cap": 0.62,
+      "strand_amp": 0.75,
+      "strand_len_h": 2.4,
+      "strand_width_h": 0.5,
+      "photo_edge_fade_h": 6.0,
+      "face_exposure": 1.0,
+      "skin_mode": "features",
+      "feat_rel_lo": 0.12,
+      "feat_rel_hi": 0.4,
+      "beard_start_iod": 0.18,
+      "beard_density": 0.42,
+      "zone_threshold_scale": {
+        "eyes": 1.0,
+        "brows": 1.0,
+        "nose": 1.35,
+        "mouth": 0.55,
+        "ears": 1.0
+      },
+      "mark_close_iod": 0.25,
+      "landmarks": true,
+      "feature_scale": 0.8,
+      "eye_band": 0.3,
+      "eye_band_lo": 0.2,
+      "eye_band_hi": 0.42,
+      "brow_gap": 1.0,
+      "sclera_margin_h": 0.12,
+      "iris_margin_h": 0.12,
+      "lid_lower": 0.22,
+      "iris_scale": 0.82,
+      "brow_gap_h": 0.8,
+      "feature_group_suffix": "_f",
+      "eye_scale": 0.68,
+      "beard_chroma_drop": 7.0,
+      "chains": true,
+      "hair_outside_face_model": true,
+      "head_outline": 0.8,
+      "contour_floor": 0.15,
+      "contour_min_w": 0.3,
+      "contour_inner_min_w": 0.6,
+      "chain_lie_share": 0.2,
+      "nose_side_start": 3,
+      "nose_side_base": 0.55,
+      "nose_side_range": 0.4,
+      "nose_step_h": 0.36
+    }
+  },
+  "optimization": {},
+  "scatter": {},
+  "accent": {
+    "enabled": true,
+    "rule": "red lips (mouth zone) or a saturated garment become accent-coloured figures"
+  },
+  "notes": "Inspired by the general technique of aerial-crowd portraits (figures as stipple dots). No reference artwork pixels, compositions or figures are used: the figures are this project's own Blender models. | Stage 26 (v4): feature lines as files of walkers (chains), v2 hair restored, head outline, per-pixel teeth, turn-robust framing."
+}
